@@ -36,7 +36,7 @@ A HTML-fájlokat letöltés után böngészőben olvashatod. A nyomtatott kézik
 
 [Nyomtatható füzet](kiadas/Paprika_es_kapor.pdf) · [Böngészőben olvasható változat](kiadas/Paprika_es_kapor.html)
 
-Nyár végi mintahét két felnőttre, hét részletes ebédrecepttel, bevásárlólistával és évszakos ötletekkel. A menü az AHEI elveit alkalmazza. A teljes pontszámot és a napi tápanyagbevitelt nem számítottuk ki. A receptek nem estek át konyhai próbán vagy független dietetikusi lektoráláson.
+A 36 oldalas második kiadásban 43 recept szerepel. A bevásárlólista a két felnőttre tervezett nyár végi mintahétre vonatkozik. A 17. oldalon kattintható receptmutató, a 19–36. oldalon további 36 választható fogás található. A menü az AHEI elveit alkalmazza. A teljes pontszámot és a napi tápanyagbevitelt nem számítottuk ki. A receptek nem estek át konyhai próbán vagy független dietetikusi lektoráláson.
 
 ## Korábbi kiadások
 
