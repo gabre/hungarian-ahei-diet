@@ -32,9 +32,9 @@ A kézikönyv az étrendi mintázatoktól az AHEI-2010 pontozásán át a hétk�
 
 A HTML-fájlokat letöltés után böngészőben olvashatod. A nyomtatott kézikönyv 3–7. oldalán találod az egészséges étrendek közös elveit. A 9. oldal az étrendváltás kutatási eredményeit magyarázza el. A 10. oldalon az adagok és a mértékegységek, a 11. oldalon a pontozási szabályok találhatók. A 33. oldal a forrásjegyzék, a 34. oldal az egészségügyi és jogi összefoglaló. A heti önellenőrző lap saját szokásaid áttekintésére szolgál. A magyar konyhát és a mintamenüt külön füzetben dolgoztuk fel.
 
-## Paprika és kapor – egy hét a magyar konyhában
+## Pannon Étrend – A magyar konyha az egészséges táplálkozás alapelvei szerint
 
-[Nyomtatható füzet](kiadas/Paprika_es_kapor.pdf) · [Böngészőben olvasható változat](kiadas/Paprika_es_kapor.html)
+[Nyomtatható füzet](kiadas/Pannon_Etrend.pdf) · [Böngészőben olvasható változat](kiadas/Pannon_Etrend.html)
 
 A 36 oldalas második kiadásban 43 recept szerepel. A bevásárlólista a két felnőttre tervezett nyár végi mintahétre vonatkozik. A 17. oldalon kattintható receptmutató, a 19–36. oldalon további 36 választható fogás található. A menü az AHEI elveit alkalmazza. A teljes pontszámot és a napi tápanyagbevitelt nem számítottuk ki. A receptek nem estek át konyhai próbán vagy független dietetikusi lektoráláson.
 
