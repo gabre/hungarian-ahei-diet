@@ -30,7 +30,13 @@ A kézikönyv az étrendi mintázatoktól az AHEI-2010 pontozásán át a hétk�
 - **Az egészséges étrendek közös alapelvei** · [Önálló háttéranyag PDF-ben](kiadas/AHEI_kozos_alapelvek.pdf) · [HTML](kiadas/AHEI_kozos_alapelvek.html)
 - [Infografikák PDF-ben](kiadas/AHEI_infografikak.pdf) · [Miért?](kiadas/AHEI_miert.png) · [Mit és hogyan?](kiadas/AHEI_mit_es_hogyan.png)
 
-A HTML-fájlokat letöltés után böngészőben olvashatod. A nyomtatott kézikönyv 3–7. oldalán találod az egészséges étrendek közös elveit. A 9. oldal az étrendváltás kutatási eredményeit magyarázza el. A 10. oldalon az adagok és a mértékegységek, a 11. oldalon a pontozási szabályok találhatók. A 33. oldal a forrásjegyzék, a 34. oldal az egészségügyi és jogi összefoglaló. A heti önellenőrző lap saját szokásaid áttekintésére szolgál. A receptek, a magyar konyha és a mintaétrend külön anyagba kerülnek.
+A HTML-fájlokat letöltés után böngészőben olvashatod. A nyomtatott kézikönyv 3–7. oldalán találod az egészséges étrendek közös elveit. A 9. oldal az étrendváltás kutatási eredményeit magyarázza el. A 10. oldalon az adagok és a mértékegységek, a 11. oldalon a pontozási szabályok találhatók. A 33. oldal a forrásjegyzék, a 34. oldal az egészségügyi és jogi összefoglaló. A heti önellenőrző lap saját szokásaid áttekintésére szolgál. A magyar konyhát és a mintamenüt külön füzetben dolgoztuk fel.
+
+## Paprika és kapor – egy hét a magyar konyhában
+
+[Nyomtatható füzet](kiadas/Paprika_es_kapor.pdf) · [Böngészőben olvasható változat](kiadas/Paprika_es_kapor.html)
+
+Nyár végi mintahét két felnőttre, hét részletes ebédrecepttel, bevásárlólistával és évszakos ötletekkel. A menü az AHEI elveit alkalmazza. A teljes pontszámot és a napi tápanyagbevitelt nem számítottuk ki. A receptek nem estek át konyhai próbán vagy független dietetikusi lektoráláson.
 
 ## Korábbi kiadások
 
