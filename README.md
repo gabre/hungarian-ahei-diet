@@ -22,7 +22,7 @@ A projekt saját anyagait és kódját másolhatod, átdolgozhatod és üzleti c
 
 Aki szabványos licencet szeretne, a saját tartalomhoz a [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.hu), a kódhoz az [MIT](LICENSE-CODE.txt) feltételeit választhatja. A külső forrásokra és betűtípusokra saját feltételeik érvényesek.
 
-## Negyedik kiadás
+## Ötödik kiadás
 
 A kézikönyv az étrendi mintázatoktól az AHEI-2010 pontozásán át a hétköznapi döntésekig vezet. A nyitófejezet Tessier és munkatársai kutatásából indul ki. A hPDI az egészséges növényi alapú táplálkozás mutatója. A vegetáriánus vagy vegán étrend követése önmagában nem határozza meg a pontszámot.
 
@@ -30,7 +30,7 @@ A kézikönyv az étrendi mintázatoktól az AHEI-2010 pontozásán át a hétk�
 - **Az egészséges étrendek közös alapelvei** · [Önálló háttéranyag PDF-ben](kiadas/AHEI_kozos_alapelvek.pdf) · [HTML](kiadas/AHEI_kozos_alapelvek.html)
 - [Infografikák PDF-ben](kiadas/AHEI_infografikak.pdf) · [Miért?](kiadas/AHEI_miert.png) · [Mit és hogyan?](kiadas/AHEI_mit_es_hogyan.png)
 
-A HTML-fájlokat letöltés után böngészőben olvashatod. A nyomtatott kézikönyv 3–7. oldalán találod az új fejezetet, a 35. oldalon pedig a hozzá tartozó forrásjegyzéket. A heti önellenőrző lap saját szokásaid áttekintésére szolgál. Konkrét étrend összeállítása külön munka lesz.
+A HTML-fájlokat letöltés után böngészőben olvashatod. A nyomtatott kézikönyv 3–7. oldalán találod az egészséges étrendek közös elveit. A 9. oldal az étrendváltás kutatási eredményeit magyarázza el. A 10. oldalon az adagok és a mértékegységek, a 11. oldalon a pontozási szabályok találhatók. A 33. oldal a forrásjegyzék, a 34. oldal az egészségügyi és jogi összefoglaló. A heti önellenőrző lap saját szokásaid áttekintésére szolgál. A receptek, a magyar konyha és a mintaétrend külön anyagba kerülnek.
 
 ## Korábbi kiadások
 
