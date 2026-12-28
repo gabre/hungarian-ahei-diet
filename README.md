@@ -1,8 +1,18 @@
 # Az AHEI a gyakorlatban
 
-AHEI étrend és magyar változat kutatási eredményei
+## A kiadvány jellege és szakmai státusza
 
-**Ismeretterjesztő anyag egészséges felnőtteknek. Független dietetikus még nem lektorálta.** A receptek és a számítások példák. Egészségügyi döntésekhez kérj személyre szabott tanácsot. [Teljes egészségügyi és felelősségi nyilatkozat](FELELOSSEG.md)
+Ez a kiadvány egy magánérdeklődésből végzett, amatőr, mesterséges intelligenciával támogatott kutató- és összefoglaló munka eredménye. Nyilvánosan hozzáférhető internetes források, tudományos publikációk, táplálkozástudományi ajánlások és élelmiszer-adatbázisok feldolgozásával készült.
+
+Az anyag nem minősül önálló tudományos kutatásnak, szisztematikus szakirodalmi áttekintésnek, szakmai irányelvnek vagy hivatalos táplálkozástudományi ajánlásnak.
+
+A mesterséges intelligencia a források felkutatásában, értelmezésében, összehasonlításában, a számítások elvégzésében, valamint a szöveg és a szemléltető anyagok elkészítésében is közreműködött. Ennek következtében az anyag téves következtetéseket, pontatlanságokat, számítási és hivatkozási hibákat is tartalmazhat.
+
+A kiadvány független orvosi, dietetikusi vagy tudományos szakmai lektoráláson nem esett át.
+
+Célja kizárólag az ismeretterjesztés, az önálló tájékozódás és a további szakmai párbeszéd elősegítése. Az olvasót arra ösztönözzük, hogy az állításokat az eredeti források alapján is ellenőrizze.
+
+A kézikönyv egészséges felnőtteknek szól. A receptek és a számítások példák. Egészségügyi döntésekhez kérj személyre szabott tanácsot. [Teljes egészségügyi és felelősségi nyilatkozat](FELELOSSEG.md)
 
 ## Szabad felhasználás
 
