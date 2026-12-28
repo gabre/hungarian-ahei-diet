@@ -1,0 +1,1635 @@
+<!DOCTYPE html>
+<html lang="hu"><head><meta charset="utf-8"/><meta content="width=device-width, initial-scale=1" name="viewport"/><title>Az AHEI a gyakorlatban</title><style>*{box-sizing:border-box}html{scroll-padding-top:4.7rem}body{margin:0;color:#203e37;background:#f3f2ea;font:17px/1.58 'DejaVu Sans',sans-serif}main,nav>div{max-width:920px;margin:auto}nav{background:#123e35;color:white;position:sticky;top:0;z-index:5}nav>div,.row,footer{display:flex;align-items:center;justify-content:space-between;gap:8px}nav>div{padding:10px 18px;font-size:.81em}nav a{color:white;text-decoration:none}select,button{padding:5px;border:0;border-radius:4px;background:#ffedc8;color:#173c34;font:inherit}a{color:#08665d;text-underline-offset:3px}section{margin:18px 0;padding:5.5%;background:#fffefa;border-radius:10px}h1,h2,h3{font-family:Georgia,'DejaVu Serif',serif;color:#12493e;line-height:1.16}h1{font-size:clamp(2.4em,6vw,4.2em);letter-spacing:-.04em;margin:.55em 0}h2{font-size:1.94em;margin:.45em 0 .76em;letter-spacing:-.025em}h3{font-size:1.2em;margin:1.3em 0 .42em}p{margin:.65em 0}small,.top{font-size:.73em;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:#985020}.top{border-bottom:1px solid #d8dacf;padding-bottom:8px}blockquote,.stats{padding:.75em 1.1em;background:#e5f1e8;border-left:4px solid #288467;margin:1.05em 0}blockquote p{margin:0}.stats b{margin-right:1em}.meal{border-bottom:1px solid #d8dacf;padding:.48em 0}.meal h3{margin:.25em 0}.meal p{margin:.35em 0}.ing{color:#086252;font-size:.91em}.buy{display:grid;grid-template-columns:1fr 1fr;gap:6px 18px}label{display:flex;gap:.45em;align-items:center}label b{margin-left:auto;white-space:nowrap}label:has(:checked){opacity:.56;text-decoration:line-through}input{width:1.2em;height:1.2em;accent-color:#14725c;flex-shrink:0}.lines,.check label{padding:.35em 0;border-bottom:1px solid #b6c8bd}.lines{height:3.4em;font-size:.85em}table{width:100%;border-collapse:collapse;font-size:.89em;line-height:1.38;margin:1.1em 0}td,th{padding:.52em .6em;border-bottom:1px solid #d6e0d9;text-align:left;vertical-align:top}th{background:#165548;color:white}tr:nth-child(even){background:#f2f5ee}ul,ol{padding-left:1.25em}li{margin:.45em 0}footer{margin-top:2em;padding-top:.7em;border-top:1px solid #ccd8ce;color:#526960;font-size:.8em}footer a{font-weight:bold;margin-left:.5em}.ref{display:flex;gap:1em;border-top:1px solid #d7ded5;padding:.74em .25em}.ref b{min-width:2em;color:#9b451e}.ref:target{background:#ffedc8}.cover{background:#12493e;color:#fefbf0;position:relative;overflow:hidden}.cover h1{color:#fffefa}.cover small{color:#fed198}.cover p{max-width:34em;font-size:1.08em}.cover a{color:#fff}.cover .row{margin-top:2.5em;border-top:1px solid #72a58c;padding-top:1em}.toc{display:grid;grid-template-columns:1fr 1fr;gap:0 2em}.toc a{display:flex;text-decoration:none;border-bottom:1px solid #d8dacf;padding:.55em 0;gap:12px;line-height:1.25}.toc b{color:#98451c;font-size:.9em}.scroller{overflow:auto}.flow{overflow-wrap:anywhere}svg{display:block;width:100%;margin:1em 0}
+@media screen and (max-width:680px){body{font-size:16px}nav>div{font-size:12px;padding:10px 9px}section{border-radius:0;padding:20px 16px}h2{font-size:1.65em}.buy,.toc{grid-template-columns:1fr}td,th{padding:.48em .33em}table{font-size:13px}nav button{display:none}.stats b{display:block}.row{flex-wrap:wrap}footer{flex-wrap:wrap}.ref{font-size:.92em}.top{font-size:11px}}
+@page{size:A4;margin:0}
+@media print{*{print-color-adjust:exact;-webkit-print-color-adjust:exact}body{background:white;font:11.65pt/1.48 'DejaVu Sans',sans-serif}nav{display:none}main{max-width:none}section{height:296.8mm;width:210mm;margin:0;break-after:page;padding:16mm 17mm 17mm;position:relative;border-radius:0;background:white;overflow:hidden}section:last-child{break-after:auto}.cover{padding:22mm 17mm}.cover h1{font-size:4em}.cover p{font-size:1.3em}.cover svg{margin:3em 0}.cover .row{position:absolute;bottom:20mm;left:17mm;right:17mm}footer{position:absolute;bottom:10mm;left:17mm;right:17mm;margin:0}.scroller{overflow:visible}.toc{font-size:10pt;gap:0 1.6em}.toc a{padding:.46em 0}.meal{padding:.52em 0}.ref{font-size:.96em}.buy{font-size:.92em}td,th{padding:.43em .55em}.top{font-size:9pt}h2{font-size:22pt}.lines{height:3em}html{scroll-padding:0}.stats{margin:.5em 0}}@media print{#p35{font-size:11.53pt}#p35 .toc{font-size:9.90pt}}@media print{#p49{font-size:10.95pt}#p49 .toc{font-size:9.40pt}}</style></head><body><nav><div><a href="#index">Tartalom</a><a href="#p25">Mintahét</a><a href="#p33">Bevásárlás</a><span>Adag <select aria-label="Felnőtt adagok száma" id="people"><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option></select> fő</span><button onclick="print()">Nyomtatás</button></div></nav><main><section class="cover"><small>Táplálkozás   /   Gyakorlati kézikönyv</small><h1>Az AHEI<br/>a gyakorlatban</h1><p>Hogyan állíts össze egy hétköznapi étrendet a reggeli zabkásától a vasárnapi ebédig?</p>
+<svg aria-label="Stilizált almák, gabonakalászok és borsószemek" role="img" viewbox="0 0 720 300" xmlns="http://www.w3.org/2000/svg">
+<rect fill="#19584b" height="300" rx="22" width="720"></rect>
+<path d="M136 101C59 53 7 162 65 238Q93 273 132 253Q183 276 213 226C258 150 215 65 136 101" fill="#eb885d"></path>
+<path d="M134 110 Q130 57 99 32" fill="none" stroke="#f9de94" stroke-width="8"></path><path d="M135 82Q144 20 212 36Q199 92 135 82" fill="#a3cb8c"></path>
+<g fill="#f3ce80"><g transform="translate(322 254) rotate(-12)"><rect height="185" width="4" y="-180"></rect><ellipse cx="17" cy="-84" rx="10" ry="25" transform="rotate(38 17 -84)"></ellipse><ellipse cx="17" cy="-124" rx="10" ry="25" transform="rotate(38 17 -124)"></ellipse><ellipse cx="17" cy="-164" rx="10" ry="25" transform="rotate(38 17 -164)"></ellipse><ellipse cx="-17" cy="-84" rx="10" ry="25" transform="rotate(-38 -17 -84)"></ellipse><ellipse cx="-17" cy="-124" rx="10" ry="25" transform="rotate(-38 -17 -124)"></ellipse><ellipse cx="-17" cy="-164" rx="10" ry="25" transform="rotate(-38 -17 -164)"></ellipse><ellipse cy="-201" rx="10" ry="24"></ellipse></g><g transform="translate(375 254) rotate(7)"><rect height="185" width="4" y="-180"></rect><ellipse cx="17" cy="-84" rx="10" ry="25" transform="rotate(38 17 -84)"></ellipse><ellipse cx="17" cy="-124" rx="10" ry="25" transform="rotate(38 17 -124)"></ellipse><ellipse cx="17" cy="-164" rx="10" ry="25" transform="rotate(38 17 -164)"></ellipse><ellipse cx="-17" cy="-84" rx="10" ry="25" transform="rotate(-38 -17 -84)"></ellipse><ellipse cx="-17" cy="-124" rx="10" ry="25" transform="rotate(-38 -17 -124)"></ellipse><ellipse cx="-17" cy="-164" rx="10" ry="25" transform="rotate(-38 -17 -164)"></ellipse><ellipse cy="-201" rx="10" ry="24"></ellipse></g><g transform="translate(417 254) rotate(20)"><rect height="185" width="4" y="-180"></rect><ellipse cx="17" cy="-84" rx="10" ry="25" transform="rotate(38 17 -84)"></ellipse><ellipse cx="17" cy="-124" rx="10" ry="25" transform="rotate(38 17 -124)"></ellipse><ellipse cx="17" cy="-164" rx="10" ry="25" transform="rotate(38 17 -164)"></ellipse><ellipse cx="-17" cy="-84" rx="10" ry="25" transform="rotate(-38 -17 -84)"></ellipse><ellipse cx="-17" cy="-124" rx="10" ry="25" transform="rotate(-38 -17 -124)"></ellipse><ellipse cx="-17" cy="-164" rx="10" ry="25" transform="rotate(-38 -17 -164)"></ellipse><ellipse cy="-201" rx="10" ry="24"></ellipse></g></g>
+<path d="M518 250Q479 34 680 40Q715 245 518 250" fill="#b9d498"></path><g fill="#39805a"><circle cx="630" cy="94" r="31"></circle><circle cx="594" cy="147" r="31"></circle><circle cx="556" cy="202" r="27"></circle></g></svg>
+<p>11 étrendi szempont   ·   7 nap   ·   28 étkezési ötlet</p><p>Ismeretterjesztő anyag egészséges felnőtteknek. Független dietetikus még nem lektorálta.</p><p style="font-size:.94em"><a href="#p49">Egészségügyi nyilatkozat</a>   ·   <a href="#p50">Felhasználási feltételek</a></p><div class="row"><a href="#index">Tartalomjegyzék ↗</a><small>2026. december · 3. kiadás</small></div></section><section id="index"><div class="top">Olvasási útmutató</div><h2>Tartalom</h2><div class="toc"><div><a href="#p1"><b>03</b>Az első három változtatás</a><a href="#p2"><b>04</b>Mit mér az AHEI?</a><a href="#p3"><b>05</b>Mit mutatnak a kutatások?</a><a href="#p4"><b>06</b>Mediterrán étrend, DASH és AHEI</a><a href="#p5"><b>07</b>Az eredeti pontozás egy helyen</a><a href="#p6"><b>08</b>Zöldségek a reggelitől a vacsoráig</a><a href="#p7"><b>09</b>Egész gyümölcs és gyümölcslé</a><a href="#p8"><b>10</b>Gabonák és a kenyér valódi tartalma</a><a href="#p9"><b>11</b>Diófélék, bab, lencse és csicseriborsó</a><a href="#p10"><b>12</b>Melyik halból mennyi?</a><a href="#p11"><b>13</b>Zsiradékok és transzzsírok</a><a href="#p12"><b>14</b>Húsok és a helyettesítés kérdése</a><a href="#p13"><b>15</b>Só, nátrium és az élelmiszercímke</a><a href="#p14"><b>16</b>Alkohol és a pontozás határa</a><a href="#p15"><b>17</b>Tojás, tej, joghurt és sajt</a><a href="#p16"><b>18</b>Burgonya, fehér kenyér és édesség</a><a href="#p17"><b>19</b>Kávé, tea és készételek</a><a href="#p18"><b>20</b>Energia, adagok és testsúly</a><a href="#p19"><b>21</b>Fehérje, szénhidrát és sport</a><a href="#p20"><b>22</b>Rost és fokozatos átállás</a><a href="#p21"><b>23</b>Mikrotápanyagok és étrend-kiegészítők</a><a href="#p22"><b>24</b>Bevásárlás és gazdaságos cserék</a><a href="#p23"><b>25</b>Magyar ételek és éttermi fogások</a></div><div><a href="#p24"><b>26</b>Előkészítés és biztonságos tárolás</a><a href="#p25"><b>27</b>Hogyan használd a recepteket?</a><a href="#p26"><b>28</b>Hétfő</a><a href="#p27"><b>29</b>Kedd</a><a href="#p28"><b>30</b>Szerda</a><a href="#p29"><b>31</b>Csütörtök</a><a href="#p30"><b>32</b>Péntek</a><a href="#p31"><b>33</b>Szombat</a><a href="#p32"><b>34</b>Vasárnap</a><a href="#p33"><b>35</b>Kamra és hűtő</a><a href="#p34"><b>36</b>Hús, hal és zöldség-gyümölcs</a><a href="#p35"><b>37</b>Energia és tápanyagok</a><a href="#p36"><b>38</b>A heti átlag és a referenciaértékek</a><a href="#p37"><b>39</b>Mit árul el a heti átlag?</a><a href="#p38"><b>40</b>A mintahét az AHEI tükrében</a><a href="#p39"><b>41</b>Gyakori kérdések</a><a href="#p40"><b>42</b>Heti önellenőrzés</a><a href="#p41"><b>43</b>Hogyan cserélj ki egy teljes fogást?</a><a href="#p42"><b>44</b>Rövid fogalomtár</a><a href="#p43"><b>45</b>A számítás ellenőrzése</a><a href="#p44"><b>46</b>Élelmiszeradatok • 1/2</a><a href="#p45"><b>47</b>Élelmiszeradatok • 2/2</a><a href="#p46"><b>48</b>Kutatások és ajánlások</a><a href="#p47"><b>49</b>Nordic Nutrition Recommendations</a><a href="#p48"><b>50</b>Adatok és további útmutatók</a><a href="#p49"><b>51</b>Egészségügyi és jogi nyilatkozat</a><a href="#p50"><b>52</b>Engedély és forrásmegjelölés</a></div></div><footer>Az oldalszámok a nyomtatott kiadást követik.<b>02</b></footer></section><section id="p1"><div class="top row"><span>Kezdés</span><span>AHEI   /   03</span></div><div class="flow"><h2>Az első három változtatás</h2><p>Ha holnap reggel ugyanazt a szendvicset készíted, mint ma, egy dolgot próbálj ki. Szeletelj mellé egy egész paprikát. Figyeld meg, hogy elfogy-e, jóllaksz-e, és szívesen megennéd-e így jövő héten is. Innen érdemes elindulni.</p>
+<h3>1. Válassz egy visszatérő étkezést</h3>
+<p>A hétköznapi reggeli, a munkahelyi ebéd vagy az esti nassolás közül kezdd azzal, amelyikről magad döntesz. Egy héten át csak azt figyeld meg, mi kerül oda rendszeresen, és mi szorul ki mellőle.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Ha általában ez kerül eléd</th>
+<th>Próbáld ki egyszer</th>
+<th>Mit figyelj meg?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Egy pohár almalé</td>
+<td>Víz és egy alma</td>
+<td>Hiányzik-e az édes ital?</td>
+</tr>
+<tr>
+<td>Zsemle szalámival</td>
+<td>Teljes kiőrlésű kenyér babkrémmel, paprikával</td>
+<td>Elég tartalmas-e délig?</td>
+</tr>
+<tr>
+<td>Hús és rizs</td>
+<td>A rizs egy része helyett párolt brokkoli, a többi köret marad</td>
+<td>Melyik fűszerezéssel ennéd újra?</td>
+</tr>
+</tbody>
+</table></div>
+<h3>2. Írd fel azt is, mi vált be</h3>
+<p>A bevásárlólistádra a következő héten már a bevált alapanyag kerüljön. Ha reggel nincs időd vágni, előző este moss meg egy paprikát. Ha a babkrém túl száraz, egy kanál vízzel és citromlével javíts az állagán.</p>
+<h3>3. Nézd meg az egész hetet</h3>
+<p>Ha hétköznap nem jutott hal az asztalra, a következő bevásárlás előtt válassz hozzá egy konkrét napot és ételt. Egy elmaradt adagot nem kell egyetlen vacsorán bepótolni. A megszokott étkezésed számít.</p>
+<blockquote>
+<p><strong>Kinek szól?</strong> Egészséges felnőtteknek, magyarországi élelmiszerekkel. A mennyiségek egy felnőtt példái. Gyereknek, várandósságban, evészavar vagy betegség miatti diéta esetén külön tervezés szükséges. A heti terv magas rost- és káliumtartalmú.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a> <a href="#refJ" title="MDOSZ · OKOSTÁNYÉR felnőtteknek">J</a></span><b>03</b></footer></section><section id="p2"><div class="top row"><span>Alapok</span><span>AHEI   /   04</span></div><div class="flow"><h2>Mit mér az AHEI?</h2><p>Az <strong>Alternate Healthy Eating Index</strong> az étrend minőségét jellemző kutatási mutató. A vizsgálatokban például azt kérdezték meg, milyen gyakran eszik valaki egy adott adag ételt. Ebből becsülték meg a szokásos napi bevitelt. Az eredeti, 2002-es változat után az AHEI-2010 tizenegy szempontját 2012-ben közölték.</p>
+<h3>Hogyan lesz az étkezésből pontszám?</h3>
+<p>A legtöbb összetevőnél megadnak egy nulla és egy tíz pontot érő mennyiséget. A következő két példa a határok között egyenletes pontozással szemlélteti a számítást. Zöldségből a napi öt adag tíz pontot ér. A napi három adag így hat pont. Hat adagért is tíz pont jár. A többlet nem ellensúlyozza például a cukros italokat.</p>
+<p>Ahol a kevesebb ér több pontot, a skála fordítva működik. Napi átlag fél adag cukros ital öt pontot ér, egy egész adag nullát. A nátriumnál a kutatók az adott népességen belüli helyzetet használták. Az alkoholnak saját skálája van.</p>
+<h3>Mi marad ki?</h3>
+<p>Az összeg legfeljebb 110 pont. Ebből nem derül ki, hogy elegendő-e az energia, jut-e elég vas az étrendbe, vagy jól viseli-e valaki a sok rostot. Ugyanazt a pontszámot két eltérő összetételű étrend is elérheti.</p>
+<h3>Háromféle számot fogsz látni</h3>
+<ul>
+<li><strong>Pontozási határ.</strong> Ennyinél jár a kutatásban a legmagasabb pontszám.</li>
+<li><strong>Szakmai ajánlás.</strong> Egy adott népességnek szóló iránymutatás, például a WHO vagy az északi országok táplálkozási ajánlása, az NNR alapján.</li>
+<li><strong>Konyhai példa.</strong> Egy lehetséges megoldás. A recept 120 gramm csirkéje például nem jelent napi csirkeszükségletet.</li>
+</ul>
+<blockquote>
+<p>A könyvben a számok mellett szereplő rövid hivatkozások a kötet végi forrásjegyzékhez vezetnek. Az átváltásokat az ott megjelölt adatokból számoltuk.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refM" title="McCullough és mtsai. (2002) · Az eredeti AHEI">M</a> <a href="#refN" title="Harmon és mtsai. (2015) · Multiethnic Cohort">N</a> <a href="#refD" title="Morze és mtsai. (2020) · HEI, AHEI és DASH, összesített kohorszvizsgálatok">D</a></span><b>04</b></footer></section><section id="p3"><div class="top row"><span>Alapok</span><span>AHEI   /   05</span></div><div class="flow"><h2>Mit mutatnak a kutatások?</h2><p>Az egyik legérdekesebb kérdés az, hogy a hosszabb életből mennyi telik jó testi és szellemi állapotban. Egy 2025-ös vizsgálatban a kutatók a 70 éves kor megérésén túl a komoly krónikus betegségeket, a fizikai teljesítőképességet, a gondolkodást és a lelki egészséget is vizsgálták.</p>
+<h3>Mit jelentett az egészséges öregedés?</h3>
+<p>A 105 015 résztvevőből 9 771 teljesítette egyszerre a feltételeket. Ez az egész minta 9,3%-a. Az AHEI szerint legjobban és leggyengébben étkező ötöd összehasonlításakor az egészséges öregedés esélyhányadosa <strong>1,86</strong> volt. A 95%-os konfidenciaintervallum 1,71–2,01. A gyakran idézett 2,24-es érték akkor adódott, amikor a kutatók 75 évre emelték a korhatárt.</p>
+<p>Az esély itt a kedvező és a kedvezőtlen kimenetelek számának aránya. Ha tíz emberből egy teljesíti a feltételeket, a valószínűség 1/10, az esély 1/9. Ezért a teljes minta 9,3%-át nem szabad megszorozni 1,86-tal a felső ötöd valószínűségének kiszámításához.</p>
+<h3>Számít-e, ha később változtatok?</h3>
+<p>A 2017-es vizsgálatban azok körében, akiknek 12 év alatt a legtöbbet javult az étrendjük, a későbbi összhalálozás alacsonyabb volt, mint a lényegében változatlan étrendű csoportban. A két csoport pillanatnyi halálozási kockázatának becsült aránya (HR) 0,91 volt (95%-os konfidenciaintervallum 0,85–0,97).</p>
+<p>Egy korábbi vizsgálatban a legmagasabb AHEI-pontszámú ötödben az összevont végpont relatív kockázata <strong>19%-kal alacsonyabb</strong> volt a legalacsonyabb ötödhöz képest (RR 0,81, 95%-os konfidenciaintervallum 0,77–0,85). A kutatók együtt értékelték a szív-érrendszeri betegségeket, a cukorbetegséget, a daganatokat és a nem sérülés miatti halálozást. A 19% az együttes eredményre vonatkozik.</p>
+<blockquote>
+<p><strong>Mit mondhatunk biztosan?</strong> A kedvezőbb étrend jobb kimenetelekkel járt együtt. A vizsgálatok megfigyelésesek, több elemzés ugyanazokat az amerikai csoportokat követte. A számokból egyéni kockázatcsökkenést nem lehet ígérni. A többféle étrendet együtt értékelő áttekintések eredménye sem írható kizárólag az AHEI javára.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refB" title="Tessier és mtsai. (2025) · Nyolc étrendi mintázat és az egészséges öregedés">B</a> <a href="#refC" title="Sotos-Prieto és mtsai. (2017) · Az étrend változása és a halálozás">C</a> <a href="#refD" title="Morze és mtsai. (2020) · HEI, AHEI és DASH, összesített kohorszvizsgálatok">D</a> <a href="#refN" title="Harmon és mtsai. (2015) · Multiethnic Cohort">N</a> <a href="#refC1" title="Sotos-Prieto és mtsai. · A halálozási arányok, NEJM">C1</a></span><b>05</b></footer></section><section id="p4"><div class="top row"><span>Alapok</span><span>AHEI   /   06</span></div><div class="flow"><h2>Mediterrán étrend, DASH és AHEI</h2><p>Képzelj el egy tányér sült halat, bulgurt, paradicsomot és uborkát citromos olívaolajjal. Ugyanez az ebéd háromféle megközelítésbe is belefér. Mindegyik más kérdésre segít választ adni.</p>
+<h3>Mediterrán étrend</h3>
+<p>Az alapot többek között zöldségek, gyümölcsök, hüvelyesek, gabonák, diófélék és olívaolaj adják. A hal gyakori szereplő. Magyar konyhában is működik a paradicsomos fehérbab, a zöldséges hal vagy az olívaolajos lencsesaláta. Importált különlegességek nélkül is összeállítható egy ilyen étkezés.</p>
+<h3>DASH</h3>
+<p>A magas vérnyomás megelőzésére és csökkentésére kidolgozott étrendi mintázat. Az adagokat az energiabevitelhez igazítja. A nátrium mellett külön figyelmet kapnak a zsírszegény tejtermékek, a zöldségek és a gyümölcsök. A fenti ebédnél számít, mennyire sós a hal, került-e ételízesítő a bulgurba, és mi kerül a salátára.</p>
+<h3>AHEI</h3>
+<p>A kutatók a hosszabb időszakra jellemző étrendet vizsgálják. Az ebéd értékeléséhez jól jön a bulgur száraz tömege és a hal fajtája. A tengeri hal neve többet mond az EPA- és DHA-bevitelről, mint az, hogy szerepelt-e hal az étlapon.</p>
+<blockquote>
+<p><strong>Melyiket kövessem?</strong> A menü összeállításához átveheted a mediterrán konyha ételeit. A DASH segíthet az adagok és a só átgondolásában. Az AHEI szempontjai alapján hetente ellenőrizheted, mi maradt ki. Magas vérnyomás vagy vesebetegség esetén a kezelési terv az elsődleges.</p>
+</blockquote>
+<p>A hazai OKOSTÁNYÉR a Magyarországon megszokott ételekhez ad támpontokat. Az adagjai nem minden esetben egyeznek az amerikai kutatásban használt egységekkel.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#ref15" title="NHLBI · DASH étrend">15</a> <a href="#ref16" title="American Heart Association · Mediterrán étrend">16</a> <a href="#refJ" title="MDOSZ · OKOSTÁNYÉR felnőtteknek">J</a></span><b>06</b></footer></section><section id="p5"><div class="top row"><span>Alapok</span><span>AHEI   /   07</span></div><div class="flow"><h2>Az eredeti pontozás egy helyen</h2><p>A táblázat a 2012-ben közzétett szabályokat foglalja össze. A mennyiségek napi átlagok. A nulla pont a skála egyik végpontja. Nem jelenti azt, hogy az adott étel egyszeri elfogyasztása betegséget okoz.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Összetevő</th>
+<th>0 pont</th>
+<th>10 pont</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zöldség burgonya nélkül</td>
+<td>0 adag</td>
+<td>legalább 5 adag</td>
+</tr>
+<tr>
+<td>Egész gyümölcs</td>
+<td>0 adag</td>
+<td>legalább 4 adag</td>
+</tr>
+<tr>
+<td>Teljes értékű gabona</td>
+<td>0 g</td>
+<td>nők 75 g, férfiak 90 g vagy több</td>
+</tr>
+<tr>
+<td>Cukros ital és gyümölcslé</td>
+<td>legalább 1 adag</td>
+<td>0 adag</td>
+</tr>
+<tr>
+<td>Diófélék és hüvelyesek együtt</td>
+<td>0 adag</td>
+<td>legalább 1 adag</td>
+</tr>
+<tr>
+<td>Vörös és feldolgozott hús</td>
+<td>legalább 1,5 adag</td>
+<td>0 adag</td>
+</tr>
+<tr>
+<td>Transzzsír</td>
+<td>legalább 4 energia%</td>
+<td>legfeljebb 0,5 energia%</td>
+</tr>
+<tr>
+<td>EPA és DHA együtt</td>
+<td>0 mg</td>
+<td>legalább 250 mg</td>
+</tr>
+<tr>
+<td>Többszörösen telítetlen zsírsavak EPA és DHA nélkül</td>
+<td>legfeljebb 2 energia%</td>
+<td>legalább 10 energia%</td>
+</tr>
+<tr>
+<td>Nátrium</td>
+<td>felső tized</td>
+<td>alsó tized</td>
+</tr>
+<tr>
+<td>Alkohol, nők</td>
+<td>legalább 2,5 ital</td>
+<td>0,5–1,5 ital</td>
+</tr>
+<tr>
+<td>Alkohol, férfiak</td>
+<td>legalább 3,5 ital</td>
+<td>0,5–2 ital</td>
+</tr>
+</tbody>
+</table></div>
+<p>A két alkoholsor egyetlen összetevő. A kutatás egy italnak nagyjából 1,2 dl bort, 3,55 dl sört vagy 0,44 dl töményt tekintett. Az absztinencia 2,5 pontot kapott. Ezek történeti kutatási egységek.</p>
+<blockquote>
+<p><strong>Az alkoholsor nem fogyasztási javaslat.</strong> A pontszám kedvéért ne kezdj inni. A napi és heti tervezéshez a könyv végén olyan ellenőrzőlistát találsz, amely alkohol nélkül is teljesíthető.</p>
+</blockquote>
+<p>A konyhai átváltásoknál egy amerikai csésze 236,6 ml. Fél csésze nagyjából 1,2 dl. A térfogat akkor válik grammá, ha tudjuk, mit és milyen állapotban tettünk a mérőedénybe.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a> <a href="#refF" title="WHO Európa · Alkohol és egészségügyi kockázat">F</a></span><b>07</b></footer></section><section id="p6"><div class="top row"><span>A 11 összetevő</span><span>AHEI   /   08</span></div><div class="flow"><h2>Zöldségek a reggelitől a vacsoráig</h2><p><strong>Öt adag naponta</strong> adja a maximális pontot. A burgonya kimarad. Egy adag fél amerikai csésze zöldség vagy egy csésze leveles zöldség. Az utóbbi nagy térfogatot foglal el, miközben kevés a tömege.</p>
+<h3>Egy nap öt adagja</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Étkezés</th>
+<th>Zöldség</th>
+<th>Konyhai mennyiség</th>
+<th>Adag</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Reggeli</td>
+<td>Paradicsom</td>
+<td>90 g darabolva</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Ebéd</td>
+<td>Brokkoli</td>
+<td>156 g főzve, aprítva</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Uzsonna</td>
+<td>Sárgarépa</td>
+<td>64 g aprítva</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Vacsora</td>
+<td>Paprika</td>
+<td>75 g kockázva</td>
+<td>1</td>
+</tr>
+</tbody>
+</table></div>
+<p>A fenti öt adag együtt körülbelül 385 g. Ha az egyik adagot szeletelt uborkára cseréled, a tömeg megváltozik. Az USDA adatai szerint egy fél csésze szeletelt uborka csupán 52 g. Ezért félrevezető volna minden zöldséghez egyetlen grammértéket megadni.</p>
+<h3>Mi legyen a vegyes ételekkel?</h3>
+<p>Tegyél a családi lecsóba 600 g paprikát és 360 g paradicsomot. Négy egyforma adagban fejenként 150 g paprika és 90 g paradicsom jut. Ez az alapanyagok nyers térfogatából becsülve három adag. A kész étel tömege a főzés alatt távozó víztől is függ. A szaft súlyát ne add hozzá még egyszer.</p>
+<h3>Ha nehéz megoldani</h3>
+<p>Használj natúr mirelit zöldséget, ha a friss rendszeresen megromlik. A mártásos keverékeknél nézd meg a sót is. Levesnél a benne lévő zöldség számít. A lé térfogatából nem derül ki az adag.</p>
+<blockquote>
+<p><strong>Egyszer mérd ki.</strong> Tölts meg egy 1,2 dl-es mérőedényt a gyakori köreteiddel, majd borítsd a saját tányérodra. Hamar megtanulod, hogyan néz ki egy adag mérleg nélkül.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refK" title="MDOSZ · Ételadagok okosan">K</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>08</b></footer></section><section id="p7"><div class="top row"><span>A 11 összetevő</span><span>AHEI   /   09</span></div><div class="flow"><h2>Egész gyümölcs és gyümölcslé</h2><p>Az AHEI két külön sorban kezeli a gyümölcsöt és a gyümölcslevet. Az egyiknél a napi négy adag adja a legtöbb pontot. A másiknál a cukrozott italokkal együtt számított napi egy adag már a skála alja.</p>
+<h3>Hogyan néz ki négy adag?</h3>
+<p>Egy közepes alma, közepes banán, egy narancs és fél csésze áfonya. Az adatbázisban ezek ehető része rendre körülbelül 182, 118, 131 és 74 g. Az alma lehet kisebb, a banán nagyobb. Hétköznapi használatra elég a darabszám és a méret.</p>
+<p>A négy adag soknak tűnhet, ha eddig hetente pár alkalommal ettél gyümölcsöt. Először legyen egy könnyen elérhető gyümölcs otthon és egy a munkahelyi táskádban. A későbbi adagokat az étvágyadhoz és az étkezéseidhez igazítsd.</p>
+<h3>Miért más a lé?</h3>
+<p>Egy narancsot gerezdenként eszel meg, a gyümölcshús rostjaival együtt. Egy pohárhoz több gyümölcs leve is kellhet. A WHO a gyümölcslevekben természetesen jelen lévő cukrot is szabad cukornak tekinti. A hozzáadott cukor nélküli felirat ezt nem változtatja meg.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Ital vagy étel</th>
+<th>Hogyan számolj vele?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Friss vagy natúr fagyasztott bogyós gyümölcs</td>
+<td>Egész gyümölcs, ha a teljes gyümölcsöt megeszed.</td>
+</tr>
+<tr>
+<td>100%-os almalé</td>
+<td>A gyümölcslé sorba kerül.</td>
+</tr>
+<tr>
+<td>Egy deci lé vízzel felöntve</td>
+<td>Az eredeti egy deci lé marad a számítás alapja.</td>
+</tr>
+<tr>
+<td>Házi, teljes gyümölcsből turmixolt ital</td>
+<td>A receptet jegyezd fel. Az eredeti cikk nem ad minden turmixra külön szabályt.</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p><strong>Egyszerű csere.</strong> A kancsóba víz, a gyümölcsöstálba az alma kerüljön. A vasárnapi kis pohár lé gyakoriságát a heti összképben érdemes nézni.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>09</b></footer></section><section id="p8"><div class="top row"><span>A 11 összetevő</span><span>AHEI   /   10</span></div><div class="flow"><h2>Gabonák és a kenyér valódi tartalma</h2><p>A pontozásban a teljes értékű gabona száraz tömege számít. A határ nőknél napi 75 g, férfiaknál 90 g. Az NNR a felnőtteknek egységesen legalább 90 g-ot javasol. A két értéket külön érdemes feltüntetni.</p>
+<h3>A legegyszerűbb számítás</h3>
+<p>Reggel 50 g natúr, teljes értékű zabpelyhet főzöl meg. Ebédre 40 g teljes értékű barna rizst mérsz ki szárazon. Ezzel már 90 g-nál jársz. A tej és a felszívott víz a gabona mennyiségét nem változtatja meg.</p>
+<h3>Mit jelent a 80%-os lisztarány?</h3>
+<p>Egy kenyérhez 400 g teljes kiőrlésű és 100 g fehér búzalisztet használsz. Sütés és kihűlés után a kenyér 800 g. A teljes kiőrlésű liszt aránya a liszteken belül 80%, a kész kenyér tömegéhez viszonyítva 50%.</p>
+<blockquote>
+<p>Egy 50 g-os szeletre átlagosan <strong>400 × 50 ÷ 800 = 25 g</strong> teljes kiőrlésű liszt jut. Ha aznap 50 g zabpelyhet is ettél, egy ilyen szelettel 75 g, kettővel 100 g az eredmény.</p>
+</blockquote>
+<h3>Mi derül ki a bolti kenyérről?</h3>
+<p>A sötét bélzet, a magos héj és a többféle gabona önmagában kevés információ. Keresd a teljes kiőrlésű lisztet az összetevők között, és nézd meg, mihez viszonyítják a százalékot. Ha csak a lisztkeverék arányát ismered, a pontos grammértékhez a recept vagy a gyártó adata is kell.</p>
+<h3>Ha a családnak főzöl</h3>
+<p>Mérd le a száraz köretet, majd a teljes elkészült mennyiséget. Ha 240 g barna rizsből 660 g főtt rizs lett, 165 g főtt adagban 60 g száraz rizs van. Egy másik edénynél változhat a vízfelvétel, ezért a saját főzésed adata a legjobb.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#ref01" title="Gabonafélék">01</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref14" title="EU · 1169/2011 rendelet, I., XIV. és XV. melléklet">14</a></span><b>10</b></footer></section><section id="p9"><div class="top row"><span>A 11 összetevő</span><span>AHEI   /   11</span></div><div class="flow"><h2>Diófélék, bab, lencse és csicseriborsó</h2><p>Az AHEI közös kategóriában pontozza a dióféléket és a hüvelyeseket. A napi egy adag eléri a felső ponthatárt. Az eredeti táblázat példái között 28 g dióféle és 15 ml földimogyoróvaj szerepel. Az NNR ettől külön napi 20–30 g diófélét ajánl.</p>
+<h3>Hogyan lehet mindkettőnek helye?</h3>
+<p>A dió olajos, energiadús, könnyen elfér a reggeli zabkásában. A főtt lencséből készülhet főzelék vagy egy húsos ragu részét is kiválthatja. Azonos pontozási kategóriájuk ellenére eltér a víz-, fehérje- és zsírtartalmuk.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Főtt, lecsöpögtetett alapanyag</th>
+<th>Egy amerikai csésze</th>
+<th>Fél csésze</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Lencse</td>
+<td>198 g</td>
+<td>99 g</td>
+</tr>
+<tr>
+<td>Fehérbab</td>
+<td>179 g</td>
+<td>kb. 90 g</td>
+</tr>
+<tr>
+<td>Csicseriborsó</td>
+<td>164 g</td>
+<td>82 g</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Ezek térfogati átváltások.</strong> A főtt hüvelyeseknél a fél csésze hasznos konyhai egység. Az AHEI eredeti lábjegyzete nem ír elő ilyen grammhatárt, ezért a mintahét dióadagját önállóan is ellenőrizzük.</p>
+<h3>Ha eddig ritkán ettél hüvelyest</h3>
+<p>Kezdj néhány kanál főtt lencsével a paradicsomos szószban. Ha jól tolerálod, a következő alkalommal növeld az arányát. Konzervnél öntsd le a levet, öblítsd át a babot, és a ténylegesen felhasznált mennyiséget mérd meg. A címkén a töltőtömeget keresd.</p>
+<blockquote>
+<p><strong>Fehérbabkrém két reggelre.</strong> Törj össze 180 g főtt fehérbabot 20 g olívaolajjal és 20 g citromlével. Adj hozzá kevés vizet és fokhagymát. Oszd ketté. Az egyik fele paprikás pirítósra, a másik mártogatósként is jó.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#ref02" title="Diófélék és magvak">02</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref21" title="NIDDK · A rostbevitel fokozatos emelése">21</a></span><b>11</b></footer></section><section id="p10"><div class="top row"><span>A 11 összetevő</span><span>AHEI   /   12</span></div><div class="flow"><h2>Melyik halból mennyi?</h2><p>Az EPA és a DHA két hosszú láncú omega-3 zsírsav. Az AHEI napi átlagban 250 mg-nál ad tíz pontot a kettőre együtt. Ez heti 1750 mg. A dióban és lenmagban található alfa-linolénsav is értékes, de közvetlenül nem írható be ebbe az összegbe.</p>
+<h3>Miért számít a halfaj?</h3>
+<p>Az amerikai NIH táblázatában a következő két konzerv azonos, nagyjából 85 g-os, lecsöpögtetett adagja szerepel. A számok milligrammban értendők.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Konzerv</th>
+<th>DHA</th>
+<th>EPA</th>
+<th>Együtt</th>
+<th>Heti két adag napi átlaga</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paradicsomos szardínia</td>
+<td>740</td>
+<td>450</td>
+<td>1190</td>
+<td>340 mg</td>
+</tr>
+<tr>
+<td>Vizes, világos húsú tonhal</td>
+<td>170</td>
+<td>20</td>
+<td>190</td>
+<td>54 mg</td>
+</tr>
+</tbody>
+</table></div>
+<p>A két szardíniaadag önmagában átlépi az AHEI zsírsavküszöbét. A két tonhaladag is hozzájárul, de jóval kisebb mértékben. A saját márkádnál változhat a halfaj és az összetétel.</p>
+<h3>Miért van akkor külön heti halajánlás?</h3>
+<p>Az NNR a halat teljes élelmiszerként vizsgálja. Heti 300–450 g fogyasztásra kész halat javasol, ebből legalább 200 g zsíros halat. A mintahéten 130 és 120 g sült lazac mellé 100 g olajos, lecsöpögtetett szardínia kerül. Ez összesen <strong>350 g</strong>.</p>
+<h3>Mit vegyek, ha drága a lazac?</h3>
+<p>Nézd meg a szardíniát, heringet és makrélát is. Azonos ehető tömegre számold az árat, a pácolt és füstölt változatoknál ellenőrizd a sót. A halfajok váltogatása segít elkerülni, hogy mindig ugyanarra a termékre támaszkodj.</p>
+<blockquote>
+<p><strong>Ha nem eszel halat</strong>, az algából készült készítmény címkéjén külön keresd az EPA és a DHA mennyiségét. Az olaj teljes tömege nem azonos a hatóanyag mennyiségével. A pótlásról egyénileg érdemes dönteni.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refG" title="NIH · Omega-3 zsírsavak, 2. táblázat">G</a> <a href="#ref03" title="Halak és tengeri élelmiszerek">03</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>12</b></footer></section><section id="p11"><div class="top row"><span>A 11 összetevő</span><span>AHEI   /   13</span></div><div class="flow"><h2>Zsiradékok és transzzsírok</h2><p>A többszörösen telítetlen zsírsavak rövidítése PUFA. Az AHEI ebből a sorból kizárja a külön pontozott EPA-t és DHA-t. A pontozásban akkor jár értük tíz pont, ha a napi energia legalább 10%-át adják. A transzzsírokat külön, fordított irányban pontozzák.</p>
+<h3>Olajból vagy zsírsavból 22 gramm?</h3>
+<p>Napi 2000 kcal esetén 10 energia% éppen 200 kcal. Grammonként 9 kcal-val számolva ez körülbelül <strong>22 g többszörösen telítetlen zsírsav</strong>. Egy kanál olajban többféle zsírsav van. A dió, a hal és más ételek is hozzáadódnak a napi összeghez.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Élelmiszer</th>
+<th>Példaadag</th>
+<th>Ebből kb. többszörösen telítetlen zsír</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Dió</td>
+<td>30 g</td>
+<td>14,2 g</td>
+</tr>
+<tr>
+<td>Mandula</td>
+<td>30 g</td>
+<td>3,7 g</td>
+</tr>
+<tr>
+<td>Repceolaj</td>
+<td>10 g</td>
+<td>2,8 g</td>
+</tr>
+<tr>
+<td>Olívaolaj</td>
+<td>10 g</td>
+<td>1,1 g</td>
+</tr>
+</tbody>
+</table></div>
+<p>Az olívaolaj főként egyszeresen telítetlen zsírsavakat ad. A táblázat egyetlen tulajdonságot mutat. Más a sorrend, ha például a fehérjetartalmat vagy az ételhez illő ízt nézed.</p>
+<h3>Vaj, zsír vagy margarin?</h3>
+<p>Ha a serpenyőbe rendszeresen sertészsír kerül, az adag egy részét helyettesítheted repceolajjal. Ha vajat használsz az íze miatt, kis mennyiség is elég lehet a kész étel tetején. Kenhető termékeknél hasonlítsd össze a telített zsírt, a sót és az elfogyasztott adagot.</p>
+<h3>Mit tudunk a transzzsírokról?</h3>
+<p>Az AHEI felső ponthatára legfeljebb 0,5 energia%, a WHO külön tájékoztatója 1 energia% alatti bevitelt javasol. Az ipari transzzsírokat érdemes kerülni. Az európai tápértéktáblázatból a pontos transzzsírtartalom többnyire nem olvasható ki. A hiányzó adatot nem számoljuk automatikusan nullának.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a> <a href="#ref09" title="Zsiradékok">09</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref14" title="EU · 1169/2011 rendelet, I., XIV. és XV. melléklet">14</a> <a href="#ref26" title="WHO · Transzzsírsavak és az ipari transzzsírok">26</a></span><b>13</b></footer></section><section id="p12"><div class="top row"><span>A 11 összetevő</span><span>AHEI   /   14</span></div><div class="flow"><h2>Húsok és a helyettesítés kérdése</h2><p>A sertés, a marha, a juh és a kecske húsa vörös hús. A feldolgozás itt olyan eljárásokra utal, mint a pácolás, füstölés és tartósító sózás. A friss darált sertéshús vörös hús. A szalámi egyszerre vörös és feldolgozott is lehet, de ugyanazt az adagot egyszer számoljuk.</p>
+<h3>Három különböző szám</h3>
+<ul>
+<li><strong>113 g</strong> az eredeti kutatás egy adag feldolgozatlan vörös húsának közelítő tömege. Feldolgozott húsból körülbelül <strong>43 g</strong> egy adag.</li>
+<li><strong>Nulla adag</strong> a maximális AHEI-pont feltétele a táblázatban. Ez az értékelési skála széle.</li>
+<li><strong>Legfeljebb heti 350 g</strong> kész vörös hús az északi ajánlás egészségügyi felső irányszáma. A feldolgozott húsból a lehető legkevesebbet javasolják.</li>
+</ul>
+<p>Ha kétszer eszel 120 g sült sertéshúst és egyszer 50 g sonkát, a heti 290 g belefér a 350 g-ba. A feldolgozott húsra vonatkozó külön szempont ettől még érvényes. A 350 g-ot nem szükséges elérni.</p>
+<h3>Kötelező helyette csirkét enni?</h3>
+<p>Nincs bizonyítottan optimális heti adag a feldolgozatlan baromfira. A csirkemell jó fehérjeforrás lehet. Ha a szalámit váltja ki, más változást jelent, mint ha a szardíniát vagy a babot szorítja ki. A pulykavirsli és a csirkemellsonka feldolgozott termék lehet, ellenőrizd az összetételt és a sótartalmat.</p>
+<blockquote>
+<p><strong>Bolognai négy főre.</strong> Ha eddig 500 g nyers darált hússal készítetted, próbáld ki egyszer 250 g nyers hússal és 250 g főtt lencsével. A hagymás alap, paradicsom és fűszerezés maradhat. A kész hús mennyiségét külön mérd, ha a heti keretet is követed.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#ref06" title="Baromfihús">06</a> <a href="#ref11" title="NNR 2023 · Vörös hús">11</a> <a href="#refJ" title="MDOSZ · OKOSTÁNYÉR felnőtteknek">J</a></span><b>14</b></footer></section><section id="p13"><div class="top row"><span>A 11 összetevő</span><span>AHEI   /   15</span></div><div class="flow"><h2>Só, nátrium és az élelmiszercímke</h2><p>Az eredeti AHEI a résztvevőket nátriumbevitelük szerint tíz egyenlő létszámú csoportba rendezte. A legalsó tized kapott tíz pontot. Más népességben ugyanaz a bevitel máshová eshet. Otthoni célként a WHO felnőtteknek szóló <strong>napi 5 g alatti sóbevitele</strong> használható.</p>
+<h3>A kenyér és a feltét összeadódik</h3>
+<p>Az alábbiak szemléltető címkeadatok. Cseréld ki a saját termékeid számaira. A számítás minden sorban azonos. A 100 g-ra jelzett sót szorozd meg az adag grammjaival, majd oszd el százzal.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Összetevő</th>
+<th>Só / 100 g</th>
+<th>Elfogyasztott adag</th>
+<th>Só az adagban</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kenyér</td>
+<td>1,2 g</td>
+<td>100 g</td>
+<td>1,20 g</td>
+</tr>
+<tr>
+<td>Felvágott</td>
+<td>2,1 g</td>
+<td>50 g</td>
+<td>1,05 g</td>
+</tr>
+<tr>
+<td>Sajt</td>
+<td>1,7 g</td>
+<td>30 g</td>
+<td>0,51 g</td>
+</tr>
+<tr>
+<td><strong>Együtt</strong></td>
+<td></td>
+<td></td>
+<td><strong>2,76 g</strong></td>
+</tr>
+</tbody>
+</table></div>
+<p>Ez az 5 g-os viszonyítási érték több mint fele. Ha a kenyér ugyanaz marad, de a két feltét helyett sózatlan főtt babból készítesz krémet, máris csökkented az étkezés sótartalmát.</p>
+<h3>Ha egy adatbázis nátriumot jelez</h3>
+<p><strong>Só grammban = nátrium milligrammban × 2,5 ÷ 1000.</strong> Például 400 mg nátrium 1 g sóegyenérték. A magyar címkén szereplő „só” értéket közvetlenül használd. A leveskocka, szójaszósz és ételízesítő is része az összegnek.</p>
+<blockquote>
+<p><strong>Konyhai próba.</strong> A főzés elején tegyél félre egy kis kimért sót az egész fazékhoz. Tálalás előtt kóstolj. A savasságot citrommal vagy ecettel, az aromát fokhagymával, petrezselyemmel vagy pirított köménnyel tudod változtatni.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a> <a href="#ref14" title="EU · 1169/2011 rendelet, I., XIV. és XV. melléklet">14</a></span><b>15</b></footer></section><section id="p14"><div class="top row"><span>A 11 összetevő</span><span>AHEI   /   16</span></div><div class="flow"><h2>Alkohol és a pontozás határa</h2><p>Az eredeti AHEI-ben az alkoholt nem fogyasztó ember kevesebb pontot kap, mint aki a kutatók által mérsékeltnek tekintett mennyiséget issza. Ez különösen jól mutatja, miért fontos különválasztani egy történeti index reprodukálását és a mai egészségügyi tanácsot.</p>
+<h3>Mit jelent ez a mindennapokban?</h3>
+<p>Ha nem iszol, nincs egészségügyi okod az AHEI kedvéért elkezdeni. A WHO európai állásfoglalása szerint nem határozható meg kockázatmentes alkoholszint. A fogyasztás csökkentése a kockázat szempontjából kedvező irány.</p>
+<h3>Mi kerüljön a pohárba?</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Helyzet</th>
+<th>Egy lehetséges megoldás</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Családi ebéd</td>
+<td>Az asztalra mindenki számára kerüljön víz.</td>
+</tr>
+<tr>
+<td>Esti lazítás</td>
+<td>Próbálj ki cukrozatlan, koffeinmentes teát.</td>
+</tr>
+<tr>
+<td>Társasági esemény</td>
+<td>Szódavíz citrommal vagy cukrozatlan ital.</td>
+</tr>
+<tr>
+<td>Alkoholmentes koktél</td>
+<td>Nézd meg a szirup és a gyümölcslé mennyiségét is.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Mennyi pontot ér egy alkoholmentes hét?</h3>
+<p>Az eredeti szabály szerint a tartós absztinencia 2,5 pontot ér a lehetséges tízből. Ha a többi tíz összetevő mindegyikére tíz pont járna, az összeg 102,5 volna. Ez pontosan az a helyzet, amikor az egészségügyi döntést érdemes előbbre helyezni a magasabb számnál.</p>
+<blockquote>
+<p><strong>A mintahét alkoholmentes.</strong> Az önellenőrző listán ezért nincs elérendő italszám, és nincs összpontszám sem. Az italoknál azt követjük, mi kerül rendszeresen a pohárba és hogyan változik a szokás.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refF" title="WHO Európa · Alkohol és egészségügyi kockázat">F</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a></span><b>16</b></footer></section><section id="p15"><div class="top row"><span>További ételek</span><span>AHEI   /   17</span></div><div class="flow"><h2>Tojás, tej, joghurt és sajt</h2><p>Amikor egy ételnek nincs saját AHEI-sora, két kérdést érdemes feltenni. Milyen tápanyagokat ad hozzá az étrendhez? Ha kihagyom, mi kerül a helyére?</p>
+<h3>Hány tojást lehet enni?</h3>
+<p>Az NNR összefoglalója alapján napi egy tojásig a megfigyeléses adatok általában nem mutattak nagyobb szív-érrendszeri kockázatot. Több tojás rendszeres fogyasztásáról kevesebb megbízható adat áll rendelkezésre. A vérzsírok egyéni válasza eltérhet. Örökletes magas koleszterinszint esetén az egyéni kezelési ajánlást kövesd.</p>
+<p>A mintahéten öt tojás szerepel, két alkalommal kettő és egyszer egy. Ez egy menüpélda. Ha nem szereted a tojást, reggelire használhatsz babkrémet vagy natúr joghurtot zabpehellyel. A két változat más tápanyagokat ad, ezért a nap egészét nézd.</p>
+<h3>Mennyi tejterméket tervezzek?</h3>
+<p>Az NNR napi 350–500 g tejjel és tejtermékkel számol egy változatos étrendben, főként a kalcium, a jód és a B12-vitamin miatt. A hazai ajánlás fél liter tejet vagy annak megfelelő kalciumtartalmú tejterméket javasol. A hazai és az északi termékek dúsítása eltérhet.</p>
+<ul>
+<li>Két deciliter tej és egy 200 g-os natúr joghurt nagyjából 400 g együtt.</li>
+<li>A sajt koncentrált élelmiszer. A kalciumhoz hasonlítsd össze az egy adagra jutó kalciumot, a sóhoz pedig a sót.</li>
+<li>A laktózmentes tehéntejben is van tejfehérje. Tejfehérje-allergia esetén nem alkalmas a tehéntej kiváltására.</li>
+</ul>
+<blockquote>
+<p><strong>Ha növényi italt választasz</strong>, ellenőrizd a fehérjét, a kalciumot és a dúsítást. Ha a dobozon 120 mg kalcium szerepel deciliterenként, két deciliterben 240 mg lesz. A jódot és a B12-vitamint külön is keresd meg. Ha nincs adat, ne tekintsd igazoltnak a pótlásukat.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref04" title="Tojás">04</a> <a href="#ref05" title="Tej és tejtermékek">05</a> <a href="#refJ" title="MDOSZ · OKOSTÁNYÉR felnőtteknek">J</a> <a href="#refI" title="EFSA · Tápanyag-referenciaértékek életkor és nem szerint">I</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref23" title="Cambridge University Hospitals · Tejallergia">23</a></span><b>17</b></footer></section><section id="p16"><div class="top row"><span>További ételek</span><span>AHEI   /   18</span></div><div class="flow"><h2>Burgonya, fehér kenyér és édesség</h2><p>A főtt burgonya jól használható köret. Az AHEI zöldségsorába nem kerül bele, ezért a vasárnapi tányéron külön helyet kaphat mellette a káposztasaláta. Sütőben, kevés olajjal vagy főzve könnyebb kézben tartani a zsiradékot és a sót.</p>
+<h3>Maradhat a fehér kifli?</h3>
+<p>Egy fehér kifli nem ad teljes értékű gabonát, de ettől még beleférhet az étrendedbe. Ha a reggelihez ragaszkodsz, ebédre készíthetsz teljes kiőrlésű tésztát, délután pedig zabos joghurtot. A teljes napot nézd át, mielőtt egy kedvelt ételt elhagysz.</p>
+<h3>Mennyi édesség fér bele?</h3>
+<p>A WHO szerint a szabad cukrokból származó energia maradjon 10% alatt. 5% alá csökkentve további előny lehetséges. Napi 2000 kcal esetén a két viszonyítási pont 50 és 25 g. A méz, szirup, cukros üdítő és gyümölcslé együtt számít. Az egész almában és a natúr tejben természetesen jelen lévő cukor más kategória.</p>
+<p><strong>Egy sütemény példája.</strong> A tésztába 120 g kristálycukor kerül. Tizenkét egyforma szelet esetén ez szeletenként 10 g hozzáadott cukor. A lekvár, cukrozott kakaó vagy máz ezt tovább növelheti. A receptből gyakran pontosabban becsülhető ez a mennyiség, mint az összes cukrot feltüntető címkéből.</p>
+<h3>Mi a helyzet az édesítőszerekkel?</h3>
+<p>A WHO a szabadcukor-bevitel hosszú távú csökkentéséhez az édes ízhez való hozzászokás mérséklését támogatja. Ha két kanál cukorral iszod a teát, próbálj először másfelet. A csökkentés üteme lehet lassú. Ez az étrendi tanács nem azonos az egyes engedélyezett édesítőszerek toxikológiai értékelésével.</p>
+<blockquote>
+<p>Ha a sütemény szombati családi program, előbb nézd meg a naponta ismétlődő édes italokat. A gyakoriság sokat számít.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref07" title="Burgonya">07</a> <a href="#ref01" title="Gabonafélék">01</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a> <a href="#ref14" title="EU · 1169/2011 rendelet, I., XIV. és XV. melléklet">14</a></span><b>18</b></footer></section><section id="p17"><div class="top row"><span>További ételek</span><span>AHEI   /   19</span></div><div class="flow"><h2>Kávé, tea és készételek</h2><h3>Kell-e kávét inni?</h3>
+<p>A cukrozatlan tea és a szűrt kávé beilleszthető az étrendbe. Egyikre sincs teljesítendő napi cél. A koffein hatása függ az időponttól és az egyéni érzékenységtől is. Ha nehezen alszol el, figyeld meg, változik-e valami, ha a délutáni kávét koffeinmentesre cseréled.</p>
+<p>Az EFSA egészséges felnőtteknél egyszerre legfeljebb 200 mg, a nap folyamán összesen legfeljebb 400 mg koffeint tekint általában biztonságosnak. Várandósságban a napi érték 200 mg. A kávé mellett a tea, energiaital és egyes edzés előtti készítmények is beleszámítanak.</p>
+<blockquote>
+<p><strong>Címkepélda.</strong> Egy 32 mg/100 ml koffeintartalmú ital fél literében 160 mg koffein van. Ha mellé 80 mg-os kávét iszol ugyanakkor, a két ital együtt 240 mg. A napi összeget és az egyszerre elfogyasztott adagot is nézd meg.</p>
+</blockquote>
+<h3>Mit jelent az ultrafeldolgozottság?</h3>
+<p>Az ilyen ételekben gyakoriak az iparilag előállított összetevők és az állagot, ízt vagy színt módosító adalékok. A magas fogyasztás több vizsgálatban kedvezőtlenebb eredményekkel járt együtt. Az NNR a tág kategória egészére nem adott külön napi grammhatárt.</p>
+<h3>Kétperces összehasonlítás a boltban</h3>
+<ol>
+<li>Válassz két azonos célra szánt terméket, például két müzlit.</li>
+<li>Az összetevők listáján keresd meg a gabonaféléket, a szirupokat és a gyümölcsöket.</li>
+<li>Azonos, 100 g-os alapon hasonlítsd össze a rostot, a cukrot, a sót és a telített zsírt. A hiányzó rostadat ismeretlen.</li>
+<li>Számold át arra, amennyit valóban a tálba öntesz.</li>
+</ol>
+<p>A natúr fagyasztott zöldséget vagy a főtt babkonzervet nyugodtan használhatod. A gyorsan elkészíthető alapanyag sokszor éppen azt teszi lehetővé, hogy otthon főzz.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refH" title="EFSA · Koffein, egyszeri és napi bevitel">H</a> <a href="#ref08" title="Italok">08</a> <a href="#ref10" title="Ultrafeldolgozott élelmiszerek">10</a> <a href="#refB" title="Tessier és mtsai. (2025) · Nyolc étrendi mintázat és az egészséges öregedés">B</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a> <a href="#ref14" title="EU · 1169/2011 rendelet, I., XIV. és XV. melléklet">14</a></span><b>19</b></footer></section><section id="p18"><div class="top row"><span>Tervezés</span><span>AHEI   /   20</span></div><div class="flow"><h2>Energia, adagok és testsúly</h2><p>A következő heti menü átlaga nagyjából 2226 kcal naponta. Ez a felsorolt ételek számított energiatartalma. A szükségleted függ többek között az életkorodtól, testméretedtől és attól, mennyit mozogsz.</p>
+<h3>Hogyan igazítsd magadhoz?</h3>
+<p>Ha a korábbi étrended mellett stabil volt a testsúlyod, és ezt szeretnéd megtartani, indulj ki a megszokott adagjaidból. A zabkása és a dió is ad energiát. Ha mindkettőt hozzáadod az eddigi reggelidhez, a teljes bevitel is emelkedik. Először döntsd el, mit vált ki az új étel.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Változtatás egy étkezésben</th>
+<th>Közelítő energiakülönbség</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>30 g-mal több száraz zabpehely</td>
+<td>+114 kcal</td>
+</tr>
+<tr>
+<td>100 g-mal több főtt burgonya</td>
+<td>+87 kcal</td>
+</tr>
+<tr>
+<td>15 g-mal több dió</td>
+<td>+98 kcal</td>
+</tr>
+<tr>
+<td>10 g-mal kevesebb olaj</td>
+<td>−88 kcal</td>
+</tr>
+<tr>
+<td>30 g-mal kevesebb száraz barna rizs</td>
+<td>−110 kcal</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Ha túl sok a mintaadag</h3>
+<p>A kisétkezést oszd meg a főétkezésekkel, vagy próbálj kisebb gabonaköretet. Ha a napod már bőven tartalmaz gabonát, onnan könnyebb elvenni, mint egy amúgy is kevés fehérjét tartalmazó fogásból. A feltüntetett változtatások egymástól független példák.</p>
+<h3>Ha éhes maradsz</h3>
+<p>Figyeld meg, melyik étkezés után vagy újra éhes. Egy puszta gyümölcs helyett próbálhatsz zabos joghurtot gyümölccsel. Ha edzés után kevés a vacsora, több köret vagy még egy szendvics is segíthet. Több héten át együtt figyeld a jóllakottságot, a testsúly alakulását és a teljesítőképességet.</p>
+<blockquote>
+<p><strong>Egyszerre egy adagon változtass.</strong> Ha tartósan fogysz szándék nélkül, rossz a közérzeted vagy csökken a terhelhetőséged, kérj egyéni kivizsgálást.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refI" title="EFSA · Tápanyag-referenciaértékek életkor és nem szerint">I</a> <a href="#ref13" title="EFSA · Tápanyagok, összefoglaló és táblázatok">13</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>20</b></footer></section><section id="p19"><div class="top row"><span>Tervezés</span><span>AHEI   /   21</span></div><div class="flow"><h2>Fehérje, szénhidrát és sport</h2><p>Az EFSA egészséges felnőtteknek szóló fehérje-referenciaértéke napi 0,83 g testtömeg-kilogrammonként. Egy 70 kg-os személynél ez körülbelül 58 g. A rendszeres és komoly edzésterhelés más célokat indokolhat.</p>
+<h3>Erősítő edzés mellett</h3>
+<p>Az ISSN sporttáplálkozási állásfoglalása a rendszeresen edzők többségénél napi 1,4–2,0 g/ttkg tartományt ad meg az izomtömeg építéséhez és megőrzéséhez. Egy 70 kg-os példán ez napi 98–140 g. A felső érték nem mindenki számára cél. A terhelés, energiaellátás és egyéni körülmények is számítanak.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Étel</th>
+<th>Adag</th>
+<th>Fehérje, kb.</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Sült csirkemell</td>
+<td>100 g</td>
+<td>31 g</td>
+</tr>
+<tr>
+<td>Sült atlanti lazac</td>
+<td>100 g</td>
+<td>22 g</td>
+</tr>
+<tr>
+<td>Főtt lencse</td>
+<td>100 g</td>
+<td>9 g</td>
+</tr>
+<tr>
+<td>Kemény tojás</td>
+<td>2 db, 100 g</td>
+<td>13 g</td>
+</tr>
+<tr>
+<td>A minta natúr joghurtja</td>
+<td>200 g</td>
+<td>11 g</td>
+</tr>
+</tbody>
+</table></div>
+<p>A heti átlag 105 g körül van, de szerdán körülbelül 86 g. Ha aznap 100 g feletti bevitel a célod, 60 g sült csirkemell körülbelül 19 g fehérjét ad hozzá. Ezzel az energia is nő. A tényleges tejtermék címkéje eltérhet az amerikai példától.</p>
+<h3>Mivel legyen energiád edzeni?</h3>
+<p>A gabonák, gyümölcsök és a burgonya szénhidrátot adnak. Edzés előtt válassz olyan ételt, amelyet jól emésztesz. Ha a babos ebéd kellemetlen közvetlenül mozgás előtt, tedd későbbre, a banánt vagy a kenyeret pedig korábbra. Edzés után egy teljes étkezés, például csirke rizzsel és párolt zöldséggel, egyszerre ad fehérjét és szénhidrátot.</p>
+<blockquote>
+<p>A sportolói fehérjetartomány egészséges emberekre vonatkozik. Vesebetegség vagy orvosilag előírt fehérjekorlátozás esetén ne ez alapján módosíts az étrendeden.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref13" title="EFSA · Tápanyagok, összefoglaló és táblázatok">13</a> <a href="#ref17" title="Jäger és mtsai. (2017) · ISSN, sport és fehérje">17</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>21</b></footer></section><section id="p20"><div class="top row"><span>Tervezés</span><span>AHEI   /   22</span></div><div class="flow"><h2>Rost és fokozatos átállás</h2><p>Az EFSA napi 25 g rostot tekint megfelelőnek felnőtteknél a normális bélműködéshez. A mintahét átlaga körülbelül 51 g. Ez sok lehet annak, aki eddig főként fehér kenyeret, húst és kevés zöldséget evett.</p>
+<h3>Négy lépés a saját tempódban</h3>
+<p>A fokozatosságot az amerikai NIDDK irritábilisbél-szindrómával élőknek is javasolja. Az alábbi négy lépés saját konyhai példa egészséges felnőtteknek. Az egyes lépésekre annyi időt szánj, amennyi jólesik.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Lépés</th>
+<th>Mit próbálj ki?</th>
+<th>Mit figyelj meg?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Első</td>
+<td>Egy étkezéshez adj egy kisebb adag párolt zöldséget.</td>
+<td>Milyen a jóllakottság és a hasi komfort?</td>
+</tr>
+<tr>
+<td>Második</td>
+<td>A szokásos péksütemény egy részét cseréld teljes kiőrlésűre.</td>
+<td>Mennyire esik jól reggel?</td>
+</tr>
+<tr>
+<td>Harmadik</td>
+<td>Két-három kanál főtt lencsét tegyél a raguba.</td>
+<td>Kell-e kisebb adag vagy több idő?</td>
+</tr>
+<tr>
+<td>Negyedik</td>
+<td>Próbálj ki egy teljes napot a mintából, az adagokat igazítsd magadhoz.</td>
+<td>Mi maradjon hosszú távon?</td>
+</tr>
+</tbody>
+</table></div>
+<p>Igyál rendszeresen a nap során. Az igényed függ a melegtől és a mozgástól is. Előírt folyadékkorlátozás esetén kövesd az orvosi javaslatot.</p>
+<h3>Egy könnyebb hétfő</h3>
+<p>A hétfői babkrémhez elsőre használj 45 g babot 90 helyett. A 70 g száraz bulgur felét cserélheted átmenetileg fehér rizsre. A gyümölcsöket oszd szét a nap folyamán. Ezekkel a cserékkel módosul a tápanyagbecslés és a teljes értékű gabona mennyisége is.</p>
+<blockquote>
+<p><strong>Nem kell minden pontozási határt az első héten elérni.</strong> Ha a puffadás tartósan zavaró, próbálj visszatérni az utolsó jól tolerált adaghoz. Visszatérő fájdalom vagy elhúzódó emésztési panasz esetén kérj szakmai segítséget.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref13" title="EFSA · Tápanyagok, összefoglaló és táblázatok">13</a> <a href="#ref21" title="NIDDK · A rostbevitel fokozatos emelése">21</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>22</b></footer></section><section id="p21"><div class="top row"><span>Tervezés</span><span>AHEI   /   23</span></div><div class="flow"><h2>Mikrotápanyagok és étrend-kiegészítők</h2><p>Egy étrend akkor is lehet egyoldalú, ha sok zöldséget tartalmaz. A mintaétrend végén számszerű becslést találsz. A saját étrendednél először azokat az élelmiszercsoportokat keresd meg, amelyek rendszeresen kimaradnak.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Ha ez ritkán szerepel</th>
+<th>Mire figyelj?</th>
+<th>Mit ellenőrizz?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tej és tejtermék</td>
+<td>Kalcium, jód, B12</td>
+<td>Mivel dúsítják a helyettesítő italt?</td>
+</tr>
+<tr>
+<td>Hal</td>
+<td>EPA, DHA, D-vitamin, jód</td>
+<td>Valóban zsíros halról van szó?</td>
+</tr>
+<tr>
+<td>Hús</td>
+<td>Vas, cink, B12</td>
+<td>Van-e más megbízható forrás, illetve megfelelően tervezett pótlás?</td>
+</tr>
+<tr>
+<td>Hüvelyes, zöldség, teljes gabona</td>
+<td>Folát, magnézium, rost</td>
+<td>Melyik étkezéshez férne hozzá egy kisebb adag?</td>
+</tr>
+</tbody>
+</table></div>
+<h3>A vas és a D-vitamin két eltérő példa</h3>
+<p>A vasigény élethelyzetenként különbözik. A táblázatban szereplő vas az elfogyasztott, nem a felszívódott mennyiség. A lencse mellé adott paprika vagy citromos saláta C-vitamint tartalmaz, ami elősegíti a növényi vas felszívódását. A tartós fáradtság okát önmagában egy menüelemzésből nem lehet azonosítani.</p>
+<p>D-vitaminnál az EFSA 15 µg-os megfelelő napi bevitele minimális bőrbeli képződést feltételez. A számított étrendi érték ettől elmaradhat. A napfényből származó hozzájárulás és az egyéni állapot nem olvasható ki a bevásárlólistából.</p>
+<h3>Mikor kerüljön elő étrend-kiegészítő?</h3>
+<p>Először nevezd meg, mit szeretnél pótolni és miért. Ellenőrizd, hogy a már használt multivitamin, külön készítmény és dúsított étel együtt mennyit tartalmaz. Gyógyszerszedés, igazolt hiány, várandósság vagy teljesen növényi étrend esetén célzott útmutatás szükséges. A vas- vagy D-vitamin-adagot ne a mintaétrend számított különbségéből vezesd le.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refI" title="EFSA · Tápanyag-referenciaértékek életkor és nem szerint">I</a> <a href="#ref13" title="EFSA · Tápanyagok, összefoglaló és táblázatok">13</a> <a href="#refL" title="NIH · Étrend-kiegészítők, szükséglet és kölcsönhatások">L</a> <a href="#ref22" title="EFSA · D-vitamin és a napfény szerepe">22</a> <a href="#ref05" title="Tej és tejtermékek">05</a> <a href="#ref24" title="NIH · Vas és felszívódás">24</a></span><b>23</b></footer></section><section id="p22"><div class="top row"><span>A konyhában</span><span>AHEI   /   24</span></div><div class="flow"><h2>Bevásárlás és gazdaságos cserék</h2><h3>Mennyiért jutok hozzá ahhoz, amit megeszem?</h3>
+<p>Egy 400 g-os konzervben lehet 240 g lecsöpögtetett bab. Ha a példabeli doboz 480 Ft, 100 g használható bab 200 Ft-ba kerül. Egy 500 g-os száraz csomagból főzés után mérd le a teljes hozamot. A főtt tömeggel osztva már összehasonlítható a két ár. A főzési időt és energiát is mérlegeld.</p>
+<h3>Melyik változatot érdemes megvenni?</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Drágább vagy kevésbé elérhető</th>
+<th>Kipróbálható csere</th>
+<th>Mi változik?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Friss áfonya télen</td>
+<td>Natúr fagyasztott bogyós gyümölcs vagy alma</td>
+<td>Eltér az adag térfogata és a tápanyagprofil.</td>
+</tr>
+<tr>
+<td>Lazac</td>
+<td>Szardínia vagy makréla</td>
+<td>Változik az EPA, DHA és a só mennyisége.</td>
+</tr>
+<tr>
+<td>Mandula</td>
+<td>Sózatlan dió vagy földimogyoró</td>
+<td>Az egyes zsírsavak aránya eltér.</td>
+</tr>
+<tr>
+<td>Előkészített salátakeverék</td>
+<td>Káposzta, répa és hagyma</td>
+<td>Hosszabban tárolható alapanyagok.</td>
+</tr>
+<tr>
+<td>Adagos ízesített joghurt</td>
+<td>Nagy doboz natúr joghurt és gyümölcs</td>
+<td>Te döntöd el, mi kerül bele.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Három dolgot nézz meg a pénztár előtt</h3>
+<ul>
+<li><strong>Egységár.</strong> A lecsöpögtetett tömegre vagy a ténylegesen megevett adagra számolj.</li>
+<li><strong>Felhasználás.</strong> Ha csak egy adaghoz kellene, tervezd meg, mire megy el a maradék. A fagyasztható ételt kisebb adagokra oszd.</li>
+<li><strong>Azonos cél.</strong> A mandula és a lencse ugyanabban az AHEI-sorban van, de a lencsét főételként, a mandulát kis adagban használod. Az egységárat hasonló szerepű ételek között értelmezd.</li>
+</ul>
+<blockquote>
+<p>A mintahét bevásárlólistája nettó mennyiségeket ad. Halnál és húsnál a sütési veszteséggel, gyümölcsnél a héjjal és magházzal is számolj.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refJ" title="MDOSZ · OKOSTÁNYÉR felnőtteknek">J</a> <a href="#refK" title="MDOSZ · Ételadagok okosan">K</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref14" title="EU · 1169/2011 rendelet, I., XIV. és XV. melléklet">14</a></span><b>24</b></footer></section><section id="p23"><div class="top row"><span>A konyhában</span><span>AHEI   /   25</span></div><div class="flow"><h2>Magyar ételek és éttermi fogások</h2><h3>Paprikás csirke nokedlivel</h3>
+<p>A szaftot a lassan megpárolt hagyma, paprika és paradicsom teszi tartalmassá. A zsiradékot mérd ki, a fűszerpaprikát a tűzről lehúzva keverd bele. Ha a tejföl ízét szereted, maradhat belőle kevés. A nokedli mellé kerüljön uborkasaláta is. A hagyományos fehér lisztes nokedli a teljes gabona sorát nem növeli.</p>
+<h3>Lencsefőzelék</h3>
+<p>A puha lencséből merj ki egy keveset, turmixold össze a főzőlé egy részével, majd keverd vissza. Így külön rántás nélkül is sűrítheted. A végén add hozzá a savas ízesítőt. A füstölt hús helyett kipróbálhatsz főtt tojást, a füstös ízhez pedig kevés füstölt paprikát.</p>
+<h3>Rakott krumpli</h3>
+<p>A burgonyát és a tojást megtarthatod. Próbáld ki egyszer a megszokott kolbászmennyiség felével, és tegyél a rétegek közé pirított hagymát. A tányéron legyen mellette friss saláta. Ha sajtot is teszel rá, sózás előtt gondolj a kolbász és a sajt együttes sótartalmára.</p>
+<h3>Menza, étterem és utazás</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Helyzet</th>
+<th>Egy praktikus kérés vagy döntés</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kétféle köret közül lehet választani</td>
+<td>„Lehet fele rizs, fele párolt zöldség?”</td>
+</tr>
+<tr>
+<td>A salátára sok öntet kerül</td>
+<td>Kérd külön az öntetet.</td>
+</tr>
+<tr>
+<td>Csak pékség van a közelben</td>
+<td>Keress teljes kiőrlésű szendvicset, mellé vizet és gyümölcsöt.</td>
+</tr>
+<tr>
+<td>Hosszú út hűtés nélkül</td>
+<td>Alma, sózatlan dió, teljes kiőrlésű száraz kenyér vagy kétszersült.</td>
+</tr>
+</tbody>
+</table></div>
+<blockquote>
+<p>Egy éttermi ebédnek ritkán ismered pontosan az összetételét. A heti naplóba azt írd, amit tényleg tudsz. A hiányzó receptet nem kell kitalálni.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refJ" title="MDOSZ · OKOSTÁNYÉR felnőtteknek">J</a> <a href="#ref06" title="Baromfihús">06</a> <a href="#ref07" title="Burgonya">07</a> <a href="#ref11" title="NNR 2023 · Vörös hús">11</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a></span><b>25</b></footer></section><section id="p24"><div class="top row"><span>A konyhában</span><span>AHEI   /   26</span></div><div class="flow"><h2>Előkészítés és biztonságos tárolás</h2><p>A mintahét egy főre szól. A reggelit és az ebédet nem kell egyszerre elkészíteni az egész hétre. A száraz alapanyagokat előre kimérheted, a hűtést igénylő ételeknél viszont a felhasználás időpontja számít.</p>
+<h3>Indulás előtt</h3>
+<ol>
+<li>A diót és a mandulát oszd napi csomagokra. Mérd ki a száraz gabonát külön tálkákba.</li>
+<li>A hüvelyeseket a csomagolás utasítása szerint készítsd el vagy használj kész konzervet. A későbbi napokra szánt adagot gyors lehűtés után fagyaszd le.</li>
+<li>A nyers húst és halat elkülönítve tárold. A salátához használj tiszta kést és deszkát. Nyers csirke kezelése után moss kezet.</li>
+<li>A romlandó ételeket tartsd lehetőleg 5 °C alatt. Munkahelyre szállításhoz használj hűtőtáskát és jégakkut, ha nem kerülnek rögtön hűtőbe.</li>
+</ol>
+<h3>Főzéskor</h3>
+<p>A receptben a csirke és a lazac tömege a már elkészült, ehető adagra vonatkozik. A sütésnél a hús legvastagabb pontján ellenőrizd a maghőmérsékletet. Baromfinál legalább 74 °C, halnál legalább 63 °C az irányadó.</p>
+<h3>Maradékok</h3>
+<p>A főtt ételt oszd kisebb, lapos edényekbe, és két órán belül tedd hűtőbe. A későbbre szánt adagokat időben fagyaszd le. Melegítéskor az étel közepe is forrósodjon át. A hűtőben olvaszd ki, és csak azt melegítsd meg, amit megeszel.</p>
+<blockquote>
+<p><strong>A rizs külön figyelmet kér.</strong> Lehetőleg frissen készítsd. A maradékot gyorsan, lehetőleg egy órán belül hűtsd le, hűtve legfeljebb egy napig tárold. Egyszer melegítsd újra, teljesen forróra. A túl sokáig szobahőmérsékleten álló rizst az újramelegítés nem teszi megbízhatóan biztonságossá.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref18" title="WHO · Az élelmiszer-biztonság öt alapelve">18</a> <a href="#ref19" title="Food Standards Agency · A főtt rizs biztonságos hűtése">19</a> <a href="#ref20" title="FoodSafety.gov · Sütési maghőmérsékletek">20</a> <a href="#ref25" title="Food Standards Agency · Maradékok és újramelegítés">25</a></span><b>26</b></footer></section><section id="p25"><div class="top row"><span>Mintahét</span><span>AHEI   /   27</span></div><div class="flow"><h2>Hogyan használd a recepteket?</h2><p>A következő hét egyetlen lehetséges összeállítás. A menüben minden nap van reggeli, ebéd, vacsora és egy több részre osztható kisétkezés. A gyümölcsöt vagy joghurtot nyugodtan tedd át ahhoz az étkezéshez, ahol jobban esik. Inni alapvetően vizet terveztünk.</p>
+<h3>Mérés a megfelelő pillanatban</h3>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Alapanyag</th>
+<th>Mikor mérd?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zab, barna rizs, bulgur, tészta</td>
+<td>Szárazon. A tészta teljes kiőrlésű, a bulgur teljes értékű búzából készüljön.</td>
+</tr>
+<tr>
+<td>Lencse, fehérbab, csicseriborsó</td>
+<td>Főzve, só nélkül, lecsöpögtetve.</td>
+</tr>
+<tr>
+<td>Csirke, lazac, burgonya, spenót, brokkoli, tojás</td>
+<td>Elkészítve, ehető rész. Egy tojás itt kb. 50 g héj nélkül.</td>
+</tr>
+<tr>
+<td>Szardínia</td>
+<td>Lecsöpögtetve, a puha, ehető szálkával együtt.</td>
+</tr>
+<tr>
+<td>Más zöldség és gyümölcs</td>
+<td>Tisztítva, ehető rész, nyersen.</td>
+</tr>
+<tr>
+<td>Kenyér, tejtermék, dió és olaj</td>
+<td>Fogyasztásra kész állapotban. A tej és az olaj is grammban szerepel.</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Mit tartalmaz az összeg?</h3>
+<p>Naponta összesen egy gramm hozzáadott sóval számoltunk, pénteken nullával. Ez a főzővízhez és a tálaláshoz használt só együttes kerete a példában. Kevesebb is elég lehet. A víz, a kis mennyiségű szárított fűszer, a kávé és a tea nem szerepel a tápanyagszámításban. A főzéshez használt olaj teljes mennyiségét elfogyasztottnak vettük.</p>
+<blockquote>
+<p><strong>Ha többen esztek</strong>, a webes változatban az adagválasztó a hozzávalókat és a bevásárlólistát egyszerre módosítja. A leírásban szereplő darabszámok, a tápértékek és a nyomtatott változat egy főre vonatkoznak. Gyerekek adagját külön kell megtervezni.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref18" title="WHO · Az élelmiszer-biztonság öt alapelve">18</a></span><b>27</b></footer></section><section id="p26"><div class="top row"><span>Mintahét</span><span>AHEI   /   28</span></div><div class="flow"><h2>Hétfő</h2><div class="stats"><b>2026 kcal</b> 105 g fehérje · 48 g rost · 3,0 g só / fő</div>
+<div class="meal"><small>Reggeli   /   504 kcal személyenként</small><h3>Almás zabkása</h3><div class="ing">zabpehely <span data-g="60">60</span> g · 1%-os tej <span data-g="200">200</span> g · alma <span data-g="182">182</span> g · dió <span data-g="15">15</span> g</div><p>A zabot főzd krémesre a tejjel és kevés vízzel. A reszelt alma felét főzd bele, a többit a dióval együtt szórd rá.</p></div>
+<div class="meal"><small>Ebéd   /   606 kcal személyenként</small><h3>Citromos csirke bulgurral</h3><div class="ing">sült csirkemell <span data-g="120">120</span> g · bulgur <span data-g="70">70</span> g · főtt brokkoli <span data-g="155">155</span> g · repceolaj <span data-g="12">12</span> g · fokhagyma <span data-g="3">3</span> g · citromlé <span data-g="15">15</span> g</div><p>A bulgurt párold puhára. A sült csirkét szeleteld rá, a brokkolit forgasd a fokhagymás, citromos olajba.</p></div>
+<div class="meal"><small>Kisétkezések   /   433 kcal személyenként</small><h3>Áfonyás joghurt és gyümölcs</h3><div class="ing">zsírszegény natúr joghurt <span data-g="200">200</span> g · áfonya <span data-g="74">74</span> g · banán <span data-g="118">118</span> g · narancs <span data-g="131">131</span> g · dió <span data-g="15">15</span> g</div><p>A banánt és a narancsot oszd el délelőttre és délutánra. A joghurtba keverd az áfonyát és a diót.</p></div>
+<div class="meal"><small>Vacsora   /   484 kcal személyenként</small><h3>Paprikás fehérbabkrém</h3><div class="ing">fehérbab <span data-g="90">90</span> g · teljes kiőrlésű búzakenyér <span data-g="90">90</span> g · piros paprika <span data-g="100">100</span> g · uborka <span data-g="100">100</span> g · olívaolaj <span data-g="10">10</span> g · citromlé <span data-g="10">10</span> g</div><p>A babot az olajjal, citrommal és egy kanál vízzel törd krémesre. Kend pirítósra. A paprikát és az uborkát vágd mellé.</p></div>
+<blockquote>
+<p>A csirke és a brokkoli tömegét sütés, illetve főzés után mérd. A dió két részletben kerül az asztalra.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>28</b></footer></section><section id="p27"><div class="top row"><span>Mintahét</span><span>AHEI   /   29</span></div><div class="flow"><h2>Kedd</h2><div class="stats"><b>2381 kcal</b> 112 g fehérje · 55 g rost · 3,4 g só / fő</div>
+<div class="meal"><small>Reggeli   /   444 kcal személyenként</small><h3>Tojásos szendvics</h3><div class="ing">teljes kiőrlésű búzakenyér <span data-g="90">90</span> g · kemény tojás <span data-g="100">100</span> g · paradicsom <span data-g="120">120</span> g · uborka <span data-g="60">60</span> g · zsírszegény natúr joghurt <span data-g="50">50</span> g</div><p>A kemény tojásokat törd össze a joghurttal. Kend a kenyérre, halmozd rá a zöldségeket.</p></div>
+<div class="meal"><small>Ebéd   /   715 kcal személyenként</small><h3>Kapros lazac burgonyával</h3><div class="ing">sült atlanti lazac <span data-g="130">130</span> g · főtt burgonya <span data-g="300">300</span> g · fejes káposzta <span data-g="100">100</span> g · sárgarépa <span data-g="60">60</span> g · zsírszegény natúr joghurt <span data-g="100">100</span> g · citromlé <span data-g="15">15</span> g · repceolaj <span data-g="8">8</span> g</div><p>A káposztát és a répát reszeld le. A joghurtot keverd kaporral és citromlével. A halat az olajjal süsd meg, tálald a salátával és a burgonyával.</p></div>
+<div class="meal"><small>Kisétkezések   /   777 kcal személyenként</small><h3>Körtés zabpohár</h3><div class="ing">zabpehely <span data-g="40">40</span> g · zsírszegény natúr joghurt <span data-g="200">200</span> g · körte <span data-g="178">178</span> g · áfonya <span data-g="74">74</span> g · narancs <span data-g="131">131</span> g · banán <span data-g="118">118</span> g · mandula <span data-g="10">10</span> g · dió <span data-g="20">20</span> g</div><p>A zabot áztasd a joghurtba. A körtét kockázd rá, add hozzá az áfonyát. A mandulát, diót, narancsot és banánt vidd magaddal külön.</p></div>
+<div class="meal"><small>Vacsora   /   445 kcal személyenként</small><h3>Paradicsomos lencseragu</h3><div class="ing">lencse <span data-g="100">100</span> g · bulgur <span data-g="55">55</span> g · paradicsom <span data-g="180">180</span> g · vöröshagyma <span data-g="40">40</span> g · fokhagyma <span data-g="3">3</span> g · repceolaj <span data-g="10">10</span> g</div><p>Az olajon fonnyaszd meg a hagymát. Főzd össze a paradicsommal és a fokhagymával, add hozzá a főtt lencsét. Tálald párolt bulgurral.</p></div>
+<blockquote>
+<p>A lencse és a bulgur külön is elkészíthető. Ha szűkös az idő, használj leöblített konzervlencsét. A sót igazítsd a címkéhez.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>29</b></footer></section><section id="p28"><div class="top row"><span>Mintahét</span><span>AHEI   /   30</span></div><div class="flow"><h2>Szerda</h2><div class="stats"><b>2107 kcal</b> 86 g fehérje · 51 g rost · 3,6 g só / fő</div>
+<div class="meal"><small>Reggeli   /   551 kcal személyenként</small><h3>Banános zabpalacsinta</h3><div class="ing">zabpehely <span data-g="65">65</span> g · banán <span data-g="118">118</span> g · 1%-os tej <span data-g="120">120</span> g · repceolaj <span data-g="5">5</span> g · zsírszegény natúr joghurt <span data-g="100">100</span> g · áfonya <span data-g="74">74</span> g</div><p>Az őrölt zabot a banánnal és a tejjel turmixold sűrűre. Pihentesd tíz percig, majd kis korongokban süsd át mindkét oldalát. Tálald áfonyás joghurttal.</p></div>
+<div class="meal"><small>Ebéd   /   525 kcal személyenként</small><h3>Fokhagymás spenótos tészta</h3><div class="ing">teljes kiőrlésű tészta <span data-g="80">80</span> g · főtt spenót <span data-g="150">150</span> g · cottage cheese (2%) <span data-g="100">100</span> g · fokhagyma <span data-g="4">4</span> g · olívaolaj <span data-g="12">12</span> g · paradicsom <span data-g="90">90</span> g</div><p>A fokhagymát röviden melegítsd az olajon. Keverd hozzá a spenótot, a kifőtt tésztát és pár kanál főzővizet. A végén add hozzá a szemcsés friss sajtot és a paradicsomot.</p></div>
+<div class="meal"><small>Kisétkezések   /   466 kcal személyenként</small><h3>Alma, narancs és dió</h3><div class="ing">alma <span data-g="182">182</span> g · narancs <span data-g="131">131</span> g · dió <span data-g="30">30</span> g · zsírszegény natúr joghurt <span data-g="180">180</span> g</div><p>A gyümölcsöt két étkezésre oszthatod. A diót törd a joghurtba.</p></div>
+<div class="meal"><small>Vacsora   /   565 kcal személyenként</small><h3>Csicseriborsós saláta pirítóssal</h3><div class="ing">csicseriborsó <span data-g="120">120</span> g · piros paprika <span data-g="100">100</span> g · uborka <span data-g="100">100</span> g · paradicsom <span data-g="90">90</span> g · teljes kiőrlésű búzakenyér <span data-g="80">80</span> g · citromlé <span data-g="15">15</span> g · repceolaj <span data-g="12">12</span> g</div><p>Darabold fel a zöldségeket, keverd össze a csicseriborsóval, citromlével és olajjal. A kenyeret pirítsd ropogósra.</p></div>
+<blockquote>
+<p>A spenótot főzés után csepegtesd le. A cottage cheese szemcsés friss sajt, a hagyományos magyar túró összetétele eltérhet.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>30</b></footer></section><section id="p29"><div class="top row"><span>Mintahét</span><span>AHEI   /   31</span></div><div class="flow"><h2>Csütörtök</h2><div class="stats"><b>2182 kcal</b> 102 g fehérje · 44 g rost · 2,0 g só / fő</div>
+<div class="meal"><small>Reggeli   /   595 kcal személyenként</small><h3>Körtés éjszakai zab</h3><div class="ing">zabpehely <span data-g="60">60</span> g · körte <span data-g="178">178</span> g · zsírszegény natúr joghurt <span data-g="200">200</span> g · áfonya <span data-g="74">74</span> g · dió <span data-g="15">15</span> g</div><p>A zabot este keverd el a joghurttal és kevés vízzel. Lefedve tedd hűtőbe. Reggel add hozzá a gyümölcsöt és a diót.</p></div>
+<div class="meal"><small>Ebéd   /   709 kcal személyenként</small><h3>Paprikás csirke barna rizzsel</h3><div class="ing">sült csirkemell <span data-g="130">130</span> g · barna rizs <span data-g="75">75</span> g · piros paprika <span data-g="120">120</span> g · paradicsom <span data-g="120">120</span> g · vöröshagyma <span data-g="40">40</span> g · zsírszegény natúr joghurt <span data-g="70">70</span> g · repceolaj <span data-g="12">12</span> g</div><p>Párold meg a hagymát, paprikát és paradicsomot. A tűzről lehúzva keverj hozzá fűszerpaprikát, majd a sült húst forrósítsd át benne. Keverj a joghurtba néhány kanál meleg szaftot, majd öntsd vissza a serpenyőbe. Kínáld frissen főtt rizzsel.</p></div>
+<div class="meal"><small>Kisétkezések   /   382 kcal személyenként</small><h3>Banán, tej és almás uzsonna</h3><div class="ing">banán <span data-g="118">118</span> g · 1%-os tej <span data-g="200">200</span> g · alma <span data-g="182">182</span> g · dió <span data-g="15">15</span> g</div><p>A tejet kortyold el a banán mellé. Az almát és a diót tedd el délutánra.</p></div>
+<div class="meal"><small>Vacsora   /   497 kcal személyenként</small><h3>Langyos burgonyás babsaláta</h3><div class="ing">fehérbab <span data-g="110">110</span> g · főtt burgonya <span data-g="220">220</span> g · uborka <span data-g="100">100</span> g · fejes káposzta <span data-g="80">80</span> g · vöröshagyma <span data-g="20">20</span> g · olívaolaj <span data-g="12">12</span> g · citromlé <span data-g="15">15</span> g</div><p>A felkarikázott burgonyát még langyosan keverd el a citromos olajjal és az apróra vágott hagymával. Add hozzá a babot, káposztát és uborkát.</p></div>
+<blockquote>
+<p>A barna rizst készítsd frissen. Az ebédhez és a vacsorához külön mérd az olajat.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>31</b></footer></section><section id="p30"><div class="top row"><span>Mintahét</span><span>AHEI   /   32</span></div><div class="flow"><h2>Péntek</h2><div class="stats"><b>2367 kcal</b> 116 g fehérje · 50 g rost · 4,3 g só / fő</div>
+<div class="meal"><small>Reggeli   /   371 kcal személyenként</small><h3>Paprikás sajtkrémes kenyér</h3><div class="ing">cottage cheese (2%) <span data-g="100">100</span> g · zsírszegény natúr joghurt <span data-g="40">40</span> g · teljes kiőrlésű búzakenyér <span data-g="90">90</span> g · piros paprika <span data-g="100">100</span> g · uborka <span data-g="80">80</span> g</div><p>A szemcsés friss sajtot keverd át joghurttal, köménnyel és fűszerpaprikával. Kend kenyérre, kínálj mellé friss zöldségeket.</p></div>
+<div class="meal"><small>Ebéd   /   573 kcal személyenként</small><h3>Szardíniás paradicsomos tészta</h3><div class="ing">olajos szardínia, szálkával <span data-g="100">100</span> g · teljes kiőrlésű tészta <span data-g="80">80</span> g · paradicsom <span data-g="180">180</span> g · fokhagyma <span data-g="3">3</span> g · olívaolaj <span data-g="5">5</span> g · citromlé <span data-g="10">10</span> g</div><p>A fokhagymát és a paradicsomot párold össze. Forgasd bele a kifőtt tésztát, végül a lecsepegtetett szardíniát. Citrommal ízesítsd.</p></div>
+<div class="meal"><small>Kisétkezések   /   820 kcal személyenként</small><h3>Gyümölcsös zabmüzli</h3><div class="ing">zsírszegény natúr joghurt <span data-g="220">220</span> g · zabpehely <span data-g="50">50</span> g · alma <span data-g="182">182</span> g · áfonya <span data-g="74">74</span> g · narancs <span data-g="131">131</span> g · banán <span data-g="118">118</span> g · mandula <span data-g="10">10</span> g · dió <span data-g="20">20</span> g</div><p>Az almát és az áfonyát keverd a zabos joghurtba. A banánt, narancsot, diót és mandulát külön adagold.</p></div>
+<div class="meal"><small>Vacsora   /   603 kcal személyenként</small><h3>Brokkolikrémleves tojással</h3><div class="ing">főtt brokkoli <span data-g="155">155</span> g · főtt burgonya <span data-g="180">180</span> g · vöröshagyma <span data-g="30">30</span> g · repceolaj <span data-g="10">10</span> g · 1%-os tej <span data-g="150">150</span> g · kemény tojás <span data-g="50">50</span> g · teljes kiőrlésű búzakenyér <span data-g="60">60</span> g</div><p>A megpárolt hagymát, a főtt brokkolit és burgonyát kevés vízzel és tejjel turmixold le, majd forrósítsd át. Főtt tojással és pirított kenyérkockákkal tálald.</p></div>
+<blockquote>
+<p>A sajt, a kenyér és a halkonzerv együtt már számottevő sót ad. Ezen a napon a számításban nincs hozzáadott só.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>32</b></footer></section><section id="p31"><div class="top row"><span>Mintahét</span><span>AHEI   /   33</span></div><div class="flow"><h2>Szombat</h2><div class="stats"><b>2105 kcal</b> 93 g fehérje · 51 g rost · 2,1 g só / fő</div>
+<div class="meal"><small>Reggeli   /   621 kcal személyenként</small><h3>Diós banánkása</h3><div class="ing">zabpehely <span data-g="60">60</span> g · 1%-os tej <span data-g="220">220</span> g · banán <span data-g="118">118</span> g · dió <span data-g="30">30</span> g</div><p>A zabot főzd meg tejben. Keverd bele a banán felét, a többit szeleteld a tetejére a dió mellé.</p></div>
+<div class="meal"><small>Ebéd   /   632 kcal személyenként</small><h3>Sült lazac és brokkolis rizs</h3><div class="ing">sült atlanti lazac <span data-g="120">120</span> g · barna rizs <span data-g="65">65</span> g · főtt brokkoli <span data-g="155">155</span> g · repceolaj <span data-g="10">10</span> g · citromlé <span data-g="15">15</span> g</div><p>A halat vékonyan olajozd be és süsd át. A párolt rizst keverd a brokkolival, locsold meg citromlével és a maradék olajjal.</p></div>
+<div class="meal"><small>Kisétkezések   /   331 kcal személyenként</small><h3>Gyümölcsök joghurttal</h3><div class="ing">zsírszegény natúr joghurt <span data-g="200">200</span> g · körte <span data-g="178">178</span> g · narancs <span data-g="131">131</span> g · áfonya <span data-g="74">74</span> g</div><p>A körtét és a narancsot edd külön, az áfonyát keverd a joghurtba.</p></div>
+<div class="meal"><small>Vacsora   /   521 kcal személyenként</small><h3>Lencsés töltött paprika</h3><div class="ing">piros paprika <span data-g="180">180</span> g · lencse <span data-g="120">120</span> g · bulgur <span data-g="45">45</span> g · paradicsom <span data-g="180">180</span> g · vöröshagyma <span data-g="40">40</span> g · repceolaj <span data-g="10">10</span> g · zsírszegény natúr joghurt <span data-g="70">70</span> g</div><p>A főtt bulgurt, a lencsét és a párolt hagymát kanalazd a félbevágott paprikákba. Paradicsomágyon süsd puhára. A joghurtot tálaláskor tedd rá.</p></div>
+<blockquote>
+<p>Ha a töltelék nem fér el a paprikában, süsd meg a maradékot mellette, a paradicsomos szaftban.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>33</b></footer></section><section id="p32"><div class="top row"><span>Mintahét</span><span>AHEI   /   34</span></div><div class="flow"><h2>Vasárnap</h2><div class="stats"><b>2411 kcal</b> 120 g fehérje · 57 g rost · 3,5 g só / fő</div>
+<div class="meal"><small>Reggeli   /   475 kcal személyenként</small><h3>Tojáskrém és paradicsom</h3><div class="ing">kemény tojás <span data-g="100">100</span> g · zsírszegény natúr joghurt <span data-g="40">40</span> g · teljes kiőrlésű búzakenyér <span data-g="100">100</span> g · paradicsom <span data-g="120">120</span> g · piros paprika <span data-g="80">80</span> g</div><p>A tojást és a joghurtot villával dolgozd össze. Ízesítsd borssal, tálald kenyérrel, paprikával és paradicsommal.</p></div>
+<div class="meal"><small>Ebéd   /   679 kcal személyenként</small><h3>Tepsis csirke joghurtos káposztával</h3><div class="ing">sült csirkemell <span data-g="130">130</span> g · főtt burgonya <span data-g="260">260</span> g · sárgarépa <span data-g="100">100</span> g · fejes káposzta <span data-g="100">100</span> g · zsírszegény natúr joghurt <span data-g="100">100</span> g · repceolaj <span data-g="12">12</span> g · citromlé <span data-g="15">15</span> g</div><p>A répát és a főtt burgonyát kevés olajon pirítsd meg. A káposztára keverj citromos joghurtot. Tálald a sült csirkével.</p></div>
+<div class="meal"><small>Kisétkezések   /   738 kcal személyenként</small><h3>Almás-áfonyás zab</h3><div class="ing">zabpehely <span data-g="45">45</span> g · 1%-os tej <span data-g="180">180</span> g · alma <span data-g="182">182</span> g · áfonya <span data-g="74">74</span> g · mandula <span data-g="10">10</span> g · dió <span data-g="20">20</span> g · banán <span data-g="118">118</span> g · narancs <span data-g="131">131</span> g</div><p>A tejben főtt zabot tálald almával, áfonyával, dióval és mandulával. A többi gyümölcsöt oszd el a nap folyamán.</p></div>
+<div class="meal"><small>Vacsora   /   519 kcal személyenként</small><h3>Csicseriborsós bulgur</h3><div class="ing">csicseriborsó <span data-g="100">100</span> g · bulgur <span data-g="55">55</span> g · piros paprika <span data-g="100">100</span> g · uborka <span data-g="100">100</span> g · paradicsom <span data-g="90">90</span> g · olívaolaj <span data-g="12">12</span> g · citromlé <span data-g="15">15</span> g</div><p>A párolt bulgurt forgasd össze a csicseriborsóval. A friss zöldségeket tálalás előtt keverd hozzá a citromos olívaolajjal.</p></div>
+<blockquote>
+<p>A napi adag itt a legnagyobb energiatartalmú. A zabos kisétkezést érdemes több részletben elfogyasztani.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>34</b></footer></section><section id="p33"><div class="top row"><span>Bevásárlólista</span><span>AHEI   /   35</span></div><div class="flow"><h2>Kamra és hűtő</h2><p>Heti nettó mennyiségek grammban. A webes listán kipipálhatod, amit már beszereztél.</p>
+<h3>Kamra és pékség</h3>
+<div class="buy"><label><input type="checkbox"/>Zabpehely <b><span data-g="380">380</span> g</b></label><label><input type="checkbox"/>Barna rizs <b><span data-g="140">140</span> g</b></label><label><input type="checkbox"/>Bulgur <b><span data-g="225">225</span> g</b></label><label><input type="checkbox"/>Teljes kiőrlésű tészta <b><span data-g="160">160</span> g</b></label><label><input type="checkbox"/>Teljes kiőrlésű búzakenyér <b><span data-g="510">510</span> g</b></label><label><input type="checkbox"/>Dió <b><span data-g="180">180</span> g</b></label><label><input type="checkbox"/>Mandula <b><span data-g="30">30</span> g</b></label><label><input type="checkbox"/>Repceolaj <b><span data-g="101">101</span> g</b></label><label><input type="checkbox"/>Olívaolaj <b><span data-g="51">51</span> g</b></label><label><input type="checkbox"/>Konyhasó <b><span data-g="6">6</span> g</b></label></div>
+<h3>Főtt hüvelyesek</h3>
+<div class="buy"><label><input type="checkbox"/>Lencse <b><span data-g="220">220</span> g</b></label><label><input type="checkbox"/>Fehérbab <b><span data-g="200">200</span> g</b></label><label><input type="checkbox"/>Csicseriborsó <b><span data-g="220">220</span> g</b></label></div>
+<h3>Tejtermék és tojás</h3>
+<div class="buy"><label><input type="checkbox"/>Zsírszegény natúr joghurt <b><span data-g="1770">1770</span> g</b></label><label><input type="checkbox"/>1%-os tej <b><span data-g="1070">1070</span> g</b></label><label><input type="checkbox"/>Cottage cheese (2%) <b><span data-g="200">200</span> g</b></label><label><input type="checkbox"/>Kemény tojás <b><span data-g="250">250</span> g</b></label></div>
+<p>A hétre <strong>öt tojás</strong> kell fejenként. A száraz hüvelyesek főzési hozama változó. A felsorolt súly kész, lecsöpögtetett mennyiség. Konzervnél a doboz nettó tömege helyett a töltőtömeget nézd.</p>
+<p>A kenyérből a későbbi napokra szánt szeleteket fagyaszd le külön. A listán kívül jól jön fűszerpaprika, bors, kapor, kömény és fahéj.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>35</b></footer></section><section id="p34"><div class="top row"><span>Bevásárlólista</span><span>AHEI   /   36</span></div><div class="flow"><h2>Hús, hal és zöldség-gyümölcs</h2><p>Heti nettó mennyiségek grammban. A webes listán kipipálhatod, amit már beszereztél.</p>
+<h3>Hús és hal</h3>
+<div class="buy"><label><input type="checkbox"/>Sült csirkemell <b><span data-g="380">380</span> g</b></label><label><input type="checkbox"/>Olajos szardínia, szálkával <b><span data-g="100">100</span> g</b></label><label><input type="checkbox"/>Sült atlanti lazac <b><span data-g="250">250</span> g</b></label></div>
+<h3>Zöldség</h3>
+<div class="buy"><label><input type="checkbox"/>Főtt burgonya <b><span data-g="960">960</span> g</b></label><label><input type="checkbox"/>Főtt brokkoli <b><span data-g="465">465</span> g</b></label><label><input type="checkbox"/>Főtt spenót <b><span data-g="150">150</span> g</b></label><label><input type="checkbox"/>Paradicsom <b><span data-g="1170">1170</span> g</b></label><label><input type="checkbox"/>Uborka <b><span data-g="540">540</span> g</b></label><label><input type="checkbox"/>Piros paprika <b><span data-g="780">780</span> g</b></label><label><input type="checkbox"/>Fejes káposzta <b><span data-g="280">280</span> g</b></label><label><input type="checkbox"/>Sárgarépa <b><span data-g="160">160</span> g</b></label><label><input type="checkbox"/>Vöröshagyma <b><span data-g="170">170</span> g</b></label><label><input type="checkbox"/>Fokhagyma <b><span data-g="13">13</span> g</b></label></div>
+<h3>Gyümölcs és citromlé</h3>
+<div class="buy"><label><input type="checkbox"/>Alma <b><span data-g="910">910</span> g</b></label><label><input type="checkbox"/>Narancs <b><span data-g="786">786</span> g</b></label><label><input type="checkbox"/>Körte <b><span data-g="534">534</span> g</b></label><label><input type="checkbox"/>Banán <b><span data-g="826">826</span> g</b></label><label><input type="checkbox"/>Áfonya <b><span data-g="518">518</span> g</b></label><label><input type="checkbox"/>Citromlé <b><span data-g="125">125</span> g</b></label></div>
+<p>A sült hús és hal mennyisége a tányérra kerülő rész. Ha például 500 g nyers csirkéből 380 g marad sütés után, akkor ez a saját 76%-os hozamod. Más sütési móddal újra mérj.</p>
+<p>Egy főre öt közepes alma, hat narancs, három körte, hét banán és kb. fél kiló áfonya szerepel. A darabszámok közelítőek. A burgonyát, brokkolit és spenótot főtt állapotban számoltuk.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>36</b></footer></section><section id="p35"><div class="top row"><span>Értékelés</span><span>AHEI   /   37</span></div><div class="flow"><h2>Energia és tápanyagok</h2><p>A táblázat egy felnőtt napi teljes menüjét mutatja. Minden sor a receptben szereplő grammok és az amerikai USDA SR Legacy adatainak szorzatából készült. Az átlag kerekítés előtt számolt érték.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Nap</th>
+<th>kcal</th>
+<th>Feh. g</th>
+<th>Zsír g</th>
+<th>Szénh. g</th>
+<th>Rost g</th>
+<th>Só g</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Hétfő</td>
+<td>2026</td>
+<td>105</td>
+<td>61</td>
+<td>285</td>
+<td>48</td>
+<td>3,0</td>
+</tr>
+<tr>
+<td>Kedd</td>
+<td>2381</td>
+<td>112</td>
+<td>77</td>
+<td>330</td>
+<td>55</td>
+<td>3,4</td>
+</tr>
+<tr>
+<td>Szerda</td>
+<td>2107</td>
+<td>86</td>
+<td>71</td>
+<td>307</td>
+<td>51</td>
+<td>3,6</td>
+</tr>
+<tr>
+<td>Csütörtök</td>
+<td>2182</td>
+<td>102</td>
+<td>63</td>
+<td>320</td>
+<td>44</td>
+<td>2,0</td>
+</tr>
+<tr>
+<td>Péntek</td>
+<td>2367</td>
+<td>116</td>
+<td>71</td>
+<td>339</td>
+<td>50</td>
+<td>4,3</td>
+</tr>
+<tr>
+<td>Szombat</td>
+<td>2105</td>
+<td>93</td>
+<td>70</td>
+<td>297</td>
+<td>51</td>
+<td>2,1</td>
+</tr>
+<tr>
+<td>Vasárnap</td>
+<td>2411</td>
+<td>120</td>
+<td>74</td>
+<td>338</td>
+<td>57</td>
+<td>3,5</td>
+</tr>
+<tr>
+<td><strong>Átlag</strong></td>
+<td>2226</td>
+<td>105</td>
+<td>70</td>
+<td>316</td>
+<td>51</td>
+<td>3,1</td>
+</tr>
+</tbody>
+</table></div>
+<h3>Hogyan olvasd a táblázatot?</h3>
+<p>A szénhidrát az amerikai adatbázis különbséggel számított teljes szénhidrátja, amelyben a rost is szerepel. Az EU-címkén a rost külön kategória. Az értékeket ne add össze. Az energia az adatbázis saját kcal-adataiból származik. A napi sorok és az étkezések kerekített értékei kis mértékben eltérhetnek.</p>
+<p>A zsír az egész hét energiájának nagyjából 28%-a. A napi 25,40 g PUFA-ból 0,939 g EPA és DHA. A többi aránya (25,40 − 0,939) × 9 ÷ 2226 × 100 ≈ 9,9%. A telített zsírsavak aránya körülbelül 5%. A rost a legalacsonyabb napon is közel 44 g. A magas érték jelentős részét a teljes gabona, a napi négy gyümölcsadag, a zöldség és a hüvelyes adja.</p>
+<h3>Hogyan számold újra egy termék cseréjét?</h3>
+<p>Ha 200 g joghurtot eszel, és a címkén 100 grammonként 4 g fehérje szerepel, a tényleges adagban 8 g van. A mintaadatbázis ugyanerre körülbelül 10,5 g-ot ad. A különbség így napi 2,5 g körüli. A márka és a recept többet változtathat a végeredményen, mint a táblázat kerekítése.</p>
+<blockquote>
+<p>A heti menü egy számított példa. A sóérték a nyersanyagok nátriumát is tartalmazza. A sózott főzővíz, az egyéni fűszerezés és a késztermékek könnyen módosíthatják.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref13" title="EFSA · Tápanyagok, összefoglaló és táblázatok">13</a> <a href="#ref14" title="EU · 1169/2011 rendelet, I., XIV. és XV. melléklet">14</a></span><b>37</b></footer></section><section id="p36"><div class="top row"><span>Értékelés</span><span>AHEI   /   38</span></div><div class="flow"><h2>A heti átlag és a referenciaértékek</h2><p>Összehasonlítás egészséges, 25 éves és idősebb, nem várandós és nem szoptató felnőttek EFSA-értékeivel. A törtjel két oldalán a nőkre, majd a férfiakra vonatkozó érték áll.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Tápanyag</th>
+<th>Napi átlag</th>
+<th>Viszonyítás</th>
+<th>Típus</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kalcium</td>
+<td>1224 mg</td>
+<td>950 mg</td>
+<td>PRI</td>
+</tr>
+<tr>
+<td>Vas</td>
+<td>15,8 mg</td>
+<td>11 vagy 16 mg</td>
+<td>PRI</td>
+</tr>
+<tr>
+<td>Magnézium</td>
+<td>605 mg</td>
+<td>300 / 350 mg</td>
+<td>AI</td>
+</tr>
+<tr>
+<td>Kálium</td>
+<td>5081 mg</td>
+<td>3500 mg</td>
+<td>AI</td>
+</tr>
+<tr>
+<td>Cink</td>
+<td>13,8 mg</td>
+<td>7,5–12,7 / 9,4–16,3 mg</td>
+<td>PRI</td>
+</tr>
+<tr>
+<td>Szelén</td>
+<td>130 µg</td>
+<td>70 µg</td>
+<td>AI</td>
+</tr>
+<tr>
+<td>B12-vitamin</td>
+<td>5,1 µg</td>
+<td>4 µg</td>
+<td>AI</td>
+</tr>
+<tr>
+<td>Folát</td>
+<td>607 µg DFE</td>
+<td>330 µg DFE</td>
+<td>PRI</td>
+</tr>
+<tr>
+<td>D-vitamin</td>
+<td>6,2 µg</td>
+<td>15 µg</td>
+<td>AI</td>
+</tr>
+<tr>
+<td>Jód</td>
+<td>nincs becslés</td>
+<td>150 µg</td>
+<td>AI</td>
+</tr>
+</tbody>
+</table></div>
+<p>A <strong>PRI</strong> a csoport szinte minden egészséges tagjának szükségletét fedező beviteli szint. Az <strong>AI</strong> megfelelőnek tekintett bevitel, amikor pontos szükségletből nem vezethető le PRI. Az AI alatti eredmény önmagában nem bizonyít hiányt. A DFE étrendi folátegyenértéket jelent.</p>
+<h3>Mit jelent a cinknél a két számsor?</h3>
+<p>A gabonákban és hüvelyesekben lévő fitát csökkentheti a cink felszívódását. Minél több fitátot tartalmaz az étrend, annál magasabb beviteli értékkel számol az EFSA.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Napi fitátbevitel</th>
+<th>300 mg</th>
+<th>600 mg</th>
+<th>900 mg</th>
+<th>1200 mg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Cink, nők, mg/nap</td>
+<td>7,5</td>
+<td>9,3</td>
+<td>11,0</td>
+<td>12,7</td>
+</tr>
+<tr>
+<td>Cink, férfiak, mg/nap</td>
+<td>9,4</td>
+<td>11,7</td>
+<td>14,0</td>
+<td>16,3</td>
+</tr>
+</tbody>
+</table></div>
+<p>A mintahét fitáttartalmát nem ismerjük. A fenti négy oszlop négy különböző feltételezéshez tartozik. A következő oldalon megmutatjuk, ez hogyan befolyásolja az eredmény értelmezését.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refI" title="EFSA · Tápanyag-referenciaértékek életkor és nem szerint">I</a> <a href="#refI1" title="EFSA · A tápanyag-referenciaértékek használata">I1</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref13" title="EFSA · Tápanyagok, összefoglaló és táblázatok">13</a> <a href="#ref22" title="EFSA · D-vitamin és a napfény szerepe">22</a></span><b>38</b></footer></section><section id="p37"><div class="top row"><span>Értékelés</span><span>AHEI   /   39</span></div><div class="flow"><h2>Mit árul el a heti átlag?</h2><p>A tápanyagtáblázat azt becsüli, mennyi tápanyag kerül az ételbe. Hogy ebből mennyi szívódik fel, és az egyénnek mennyire van szüksége, azt más tényezők is befolyásolják.</p>
+<h3>Vas és cink</h3>
+<p>Férfiaknál és a menopauza után 11 mg, menopauza előtt általában 16 mg a vas napi referenciaértéke. A mintahét átlaga 15,81 mg. A 16 mg-hoz képest a 0,19 mg-os eltérésből nem állapítható meg vashiány. Az alapanyagok összetétele és a vas felszívódása is változó.</p>
+<p>A napi 13,78 mg cink egy férfinál a 600 mg fitáthoz tartozó 11,7 mg fölött, a 900 mg fitáthoz tartozó 14 mg alatt van. A fitátbevitel ismerete nélkül nem tudjuk kiválasztani a megfelelő oszlopot. A nőkre megadott négy népességi értéket a számított mennyiség meghaladja.</p>
+<h3>D-vitamin és a tej dúsítása</h3>
+<p>Az amerikai adatbázis 01082-es tejtétele dúsított, 100 grammonként 1,2 µg D-vitaminnal. A kiválasztott adatból a természetes és a hozzáadott rész külön nem olvasható ki. A mintahét 1070 g tejet tartalmaz.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Hogyan számolunk a tejjel?</th>
+<th>D-vitamin a teljes étrendből</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A tej hozzájárulását nullának vesszük, ahogy a mintahéten</td>
+<td>6,20 µg/nap</td>
+</tr>
+<tr>
+<td>Az amerikai dúsított tej teljes értékét használjuk</td>
+<td>8,04 µg/nap</td>
+</tr>
+</tbody>
+</table></div>
+<p>A tej hozzájárulása 1070 × 1,2 ÷ 100 ÷ 7 ≈ 1,83 µg naponta. A saját tejeddel akkor tudsz pontosítani, ha ismered a D-vitamin-tartalmát. Az EFSA 15 µg-os értéke minimális bőrbeli képződésre vonatkozik. A különbségből nem számítható ki személyes pótlási adag.</p>
+<h3>Jód</h3>
+<p>A tej jódtartalmát az állatok takarmánya és a tejfeldolgozás is befolyásolja. A halak és a használt só pontos jódtartalmát sem ismerjük. A táblázatban ezért nincs becslés. Ha sózol, választhatsz jódozott sót a meglévő mennyiségen belül. A jód miatt ne növeld a sóadagot.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref13" title="EFSA · Tápanyagok, összefoglaló és táblázatok">13</a> <a href="#ref22" title="EFSA · D-vitamin és a napfény szerepe">22</a> <a href="#ref24" title="NIH · Vas és felszívódás">24</a> <a href="#refJ1" title="NIH · Mi befolyásolja a tej és más ételek jódtartalmát?">J1</a> <a href="#refJ2" title="WHO · Sóbevitel és jódozott só">J2</a></span><b>39</b></footer></section><section id="p38"><div class="top row"><span>Értékelés</span><span>AHEI   /   40</span></div><div class="flow"><h2>A mintahét az AHEI tükrében</h2><p>Melyik következtetést támasztja alá a recept, és melyikhez kellene több adat? Ahol a mennyiséget csak becsülni lehet, a bizonytalanságot is feltüntettük.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Összetevő</th>
+<th>Mit mutat a hét?</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zöldség</td>
+<td>A hat leggyakoribb zöldségből a legalacsonyabb napi becslés 5,25 adag. A burgonyát kihagytuk. Az átváltás az alábbi példát követi.</td>
+</tr>
+<tr>
+<td>Gyümölcs</td>
+<td>Naponta három közepes darab és 74 g áfonya. Ez négy kutatási adag.</td>
+</tr>
+<tr>
+<td>Teljes gabona</td>
+<td>Zab, barna rizs, teljes értékű bulgur és teljes kiőrlésű tészta együtt 905 g, napi átlag 129 g. A kenyeret kihagytuk ebből a számításból.</td>
+</tr>
+<tr>
+<td>Italok</td>
+<td>Víz az alapital. Nincs cukros ital vagy pohár gyümölcslé. Az ételízesítő citromlevet külön kezeltük.</td>
+</tr>
+<tr>
+<td>Diófélék, hüvelyesek</td>
+<td>Napi 30 g dióféle, továbbá összesen 640 g főtt hüvelyes.</td>
+</tr>
+<tr>
+<td>Vörös és feldolgozott hús</td>
+<td>Nem szerepel a receptekben.</td>
+</tr>
+<tr>
+<td>Transzzsír</td>
+<td>A termékadatok nem elég pontosak a biztos értékeléshez.</td>
+</tr>
+<tr>
+<td>EPA és DHA</td>
+<td>Heti átlagban kb. 939 mg/nap. Jelentős része a két lazacadagból származik.</td>
+</tr>
+<tr>
+<td>Többszörösen telítetlen zsírok</td>
+<td>Összesen 10,3 energia%. Az AHEI szerint az EPA és DHA levonása után <strong>9,9 energia%</strong> marad, közel a 10%-os ponthatárhoz.</td>
+</tr>
+<tr>
+<td>Nátrium</td>
+<td>Napi kb. 1253 mg, azaz 3,1 g sóegyenérték. A WHO határa alatt, népességi tized nincs.</td>
+</tr>
+<tr>
+<td>Alkohol</td>
+<td>A hét alkoholmentes.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Hétfői példa.</strong> A főtt brokkoliból 155 ÷ 78, a darabolt paprikából 100 ÷ 74,5, a szeletelt uborkából 100 ÷ 52 adag jut a tányérra. Összesen kb. 5,25 adag. A többi napon a paradicsomot 90, az aprított káposztát 44,5, a répát 64 grammos adaggal számoltuk. A darabolás és a főzés módosíthatja a térfogatot.</p>
+<blockquote>
+<p><strong>Miért nincs 110 pontos eredmény?</strong> A becsült menü nem ugyanaz a mérés, mint a kutatók szokásos étrendet felmérő kérdőíve. A nátriumhoz nincs megfelelő összehasonlító népesség, a transzzsírhoz pedig nincs elég adat.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refE" title="WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás">E</a> <a href="#refG" title="NIH · Omega-3 zsírsavak, 2. táblázat">G</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>40</b></footer></section><section id="p39"><div class="top row"><span>Saját hét</span><span>AHEI   /   41</span></div><div class="flow"><h2>Gyakori kérdések</h2><h3>Az öt adag zöldség és négy adag gyümölcs kötelező?</h3>
+<p>Ezeknél a mennyiségeknél ér véget az AHEI két pontskálája. Ha eddig kevés zöldséget ettél, már azzal is előrébb jutsz, ha naponta eggyel több alkalommal teszel belőle a tányérodra. Az elfogyasztott étel mennyiségét igazítsd az energiaigényedhez és az emésztésedhez.</p>
+<h3>A zabos házi kifli teljes értékű gabonának számít?</h3>
+<p>Ha 500 g fehér liszt és 200 g teljes értékű zabpehely kerül a tésztába, a teljes adaghoz 200 g számítható be. Tíz azonos kiflinél átlagosan 20 g jut egyre, húsznál 10 g. A tej és a zsiradék a teljes recept tápértékét módosítja, a gabonaösszeget nem.</p>
+<h3>Egy marék dió kiváltja a lencsét?</h3>
+<p>A pontozás közös sorában elegendő lehet. A főtt lencse fogásként más szerepet tölt be. Ha ma már ettél diót, attól még lehet lencsefőzelék az ebéd. Ha az energiabeviteledre figyelsz, a diót érdemes egyszer lemérni.</p>
+<h3>Elég-e a tonhal, ha más halat nem szeretek?</h3>
+<p>A tonhal ad fehérjét és valamennyi EPA-t, DHA-t. A konkrét fajtától függ, hogy mennyit. A korábbi táblázat világos húsú tonhalpéldájával a heti két adag messze elmarad a zsírsavcéltól. Érdemes több fajtát és elkészítést kipróbálni.</p>
+<h3>Mi legyen, ha hétvégén vendégségben eszem?</h3>
+<p>Egyél abból, amit szívesen választasz. Ha van zöldségköret, szedj belőle is. Következő alkalommal térj vissza a megszokott étkezésedhez. Egyetlen ebéd miatt nincs szükség koplalásra vagy utólagos pontszámolásra.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refG" title="NIH · Omega-3 zsírsavak, 2. táblázat">G</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>41</b></footer></section><section id="p40"><div class="top row"><span>Saját hét</span><span>AHEI   /   42</span></div><div class="flow"><h2>Heti önellenőrzés</h2><p>Válassz két kérdést a következő hétre. A jelölőnégyzetek emlékeztetők. A jelöléseket a webes változat nem menti el. Nyomtatásban a lap újra felhasználható.</p>
+<h3>A napi rutin</h3>
+<div class="check"><label><input type="checkbox"/>Került zöldség egynél több étkezéshez?</label><label><input type="checkbox"/>Ettem egész gyümölcsöt, és többnyire vizet ittam?</label><label><input type="checkbox"/>Tudom, honnan származott a teljes értékű gabona?</label><label><input type="checkbox"/>Volt az étkezéseimben dióféle vagy hüvelyes?</label><label><input type="checkbox"/>Volt elegendő étel a jóllakottsághoz és a mozgáshoz?</label></div>
+<h3>Az egész hét</h3>
+<div class="check"><label><input type="checkbox"/>Milyen halat ettem, és mekkora volt az ehető adag?</label><label><input type="checkbox"/>Melyik alkalommal váltottam ki a feldolgozott húst?</label><label><input type="checkbox"/>Megnéztem két gyakori termék sótartalmát?</label><label><input type="checkbox"/>Van rendszeres kalcium-, jód- és B12-forrásom?</label><label><input type="checkbox"/>Jól toleráltam a rostot, és elég folyadékot ittam?</label></div>
+<h3>A következő bevásárlás előtt</h3>
+<div class="lines">Ezt az ételt szívesen elkészítem újra</div>
+<div class="lines">Ezen az egy szokáson változtatok</div>
+<div class="lines">Ezt kell hozzá megvennem</div>
+<blockquote>
+<p>Például kedden a munkahelyi szendvicsbe babkrém kerül. Hétfőn veszek egy konzerv fehérbabot, paprikát és citromot. Este elkészítem a krémet, reggel pedig csak összeállítom a szendvicset.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refJ" title="MDOSZ · OKOSTÁNYÉR felnőtteknek">J</a></span><b>42</b></footer></section><section id="p41"><div class="top row"><span>Saját hét</span><span>AHEI   /   43</span></div><div class="flow"><h2>Hogyan cserélj ki egy teljes fogást?</h2><p>A csere akkor a legegyszerűbb, ha előre eldöntöd, mit szeretnél közel azonos szinten tartani. A költség, az energia és a fehérje nem mindig változik együtt.</p>
+<h3>Ugyanannyi fehérje vagy ugyanannyi energia?</h3>
+<p>A hétfői 120 g sült mellhús önmagában 198 kcal-t és 37 g fehérjét ad. Ha 120 g főtt lencsére váltasz, 139 kcal és 11 g fehérje lesz a tányéron ebből az összetevőből. A rostbevitel ugyanakkor közel 9,5 g-mal nő. A lencse hasznos csere lehet, de gondold át mellé a nap többi étkezését is.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Kombináció</th>
+<th>Energia</th>
+<th>Fehérje</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>120 g sült csirkemell</td>
+<td>198 kcal</td>
+<td>37 g</td>
+</tr>
+<tr>
+<td>120 g főtt lencse</td>
+<td>139 kcal</td>
+<td>11 g</td>
+</tr>
+<tr>
+<td>120 g főtt lencse és 2 tojás</td>
+<td>294 kcal</td>
+<td>23 g</td>
+</tr>
+<tr>
+<td>120 g főtt lencse és 100 g cottage cheese</td>
+<td>220 kcal</td>
+<td>21 g</td>
+</tr>
+</tbody>
+</table></div>
+<p>Ezek az értékek a köretet nem tartalmazzák. Ha a teljes napi fehérjéd egyébként megfelel az igényednek, nincs szükség minden étkezésnél ugyanannyi fehérjére. Ha viszont a napi mennyiséget is növelni szeretnéd, a megoldás lehet másik étkezésben is.</p>
+<h3>Ha a pénteki szardínia marad ki</h3>
+<p>A két lazacétkezés a példahéten önmagában is elég az átlagos EPA- és DHA-célhoz. A halfogyasztás tömege viszont 350-ről 250 g-ra csökken. A szálkás szardíniával kalcium is kiesik. Egyetlen „egyenértékű” cserével nehéz mindhárom szempontot megőrizni.</p>
+<blockquote>
+<p><strong>A saját menüdben</strong> először írd le, miért cserélsz. Ha a cél az olcsóbb ebéd, az azonos árú adagokat, ha a fehérjebevitel, az azonos fehérjetartalmú adagokat hasonlítsd össze.</p>
+</blockquote></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref03" title="Halak és tengeri élelmiszerek">03</a> <a href="#ref13" title="EFSA · Tápanyagok, összefoglaló és táblázatok">13</a></span><b>43</b></footer></section><section id="p42"><div class="top row"><span>Melléklet</span><span>AHEI   /   44</span></div><div class="flow"><h2>Rövid fogalomtár</h2><h3>Az adagok nyelve</h3>
+<p><strong>Adag.</strong> Egy adott rendszer számítási egysége. Egy tányér étel több zöldségadagot is tartalmazhat. A receptben az adag egy személy étkezését jelenti.</p>
+<p><strong>Ehető rész.</strong> Amit valóban megeszel. A banánhéj, a kidobott csont és a leöntött konzervlé nem része. A szardínia puha szálkája beleszámít, ha elfogyasztod.</p>
+<p><strong>Száraz tömeg.</strong> A gabona főzés előtti tömege. A kész köret nagyobb tömegének jelentős része felszívott víz.</p>
+<h3>Zsírok és energia</h3>
+<p><strong>Energia%.</strong> A napi energia adott összetevőből származó hányada. Ha 2000 kcal-ból 600 kcal származik zsírból, akkor a zsír aránya 30 energia%.</p>
+<p><strong>ALA, EPA, DHA.</strong> Három omega-3 zsírsav. Az ALA az alfa-linolénsav, az EPA az eikozapentaénsav, a DHA a dokozahexaénsav. Az AHEI hosszú láncú omega-3 sorában az utóbbi kettőt adjuk össze.</p>
+<p><strong>PUFA.</strong> A többszörösen telítetlen zsírsavak gyűjtőneve. Az adatbázis összesített értékében omega-3 és omega-6 zsírsavak is szerepelnek. Az AHEI külön PUFA-sorához vond le az EPA és a DHA tömegét az összesből.</p>
+<h3>A kutatási eredmények nyelve</h3>
+<p><strong>Ötöd és tized.</strong> Ha a résztvevőket sorba rendezzük és öt vagy tíz egyforma létszámú részre osztjuk, az alsó és felső csoport eredménye összevethető.</p>
+<p><strong>Relatív kockázat.</strong> Két csoportban a bekövetkezés valószínűségének hányadosa. Ha egy elméleti példában a gyakoriság 10%-ról 8%-ra csökken, a relatív csökkenés 20%, az abszolút különbség két százalékpont.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#refA" title="Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei">A</a> <a href="#refB" title="Tessier és mtsai. (2025) · Nyolc étrendi mintázat és az egészséges öregedés">B</a> <a href="#refG" title="NIH · Omega-3 zsírsavak, 2. táblázat">G</a> <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref14" title="EU · 1169/2011 rendelet, I., XIV. és XV. melléklet">14</a></span><b>44</b></footer></section><section id="p43"><div class="top row"><span>Melléklet</span><span>AHEI   /   45</span></div><div class="flow"><h2>A számítás ellenőrzése</h2><p>A tápanyagadatok forrása a USDA FoodData Central 2018. áprilisi SR Legacy kiadása. A következő két táblázat az adatbázis NDB azonosítóit tartalmazza. A ténylegesen megvásárolt élelmiszer címkéje pontosabb lehet a hozzá legközelebb álló amerikai tételnél.</p>
+<h3>Egy étkezés újraszámolása</h3>
+<p>A hétfői zabkásában 60 g száraz zab, 200 g tej, 182 g alma és 15 g dió van. Szorozd meg mindegyik alapanyag 100 g-ra megadott értékét rendre 0,60-nal, 2,00-val, 1,82-vel és 0,15-tel, majd add össze a négy eredményt.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Alapanyag</th>
+<th>Mennyiség</th>
+<th>kcal</th>
+<th>Fehérje</th>
+<th>Rost</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zabpehely</td>
+<td>60 g</td>
+<td>227</td>
+<td>7,9 g</td>
+<td>6,1 g</td>
+</tr>
+<tr>
+<td>1%-os tej</td>
+<td>200 g</td>
+<td>84</td>
+<td>6,7 g</td>
+<td>0,0 g</td>
+</tr>
+<tr>
+<td>Alma</td>
+<td>182 g</td>
+<td>95</td>
+<td>0,5 g</td>
+<td>4,4 g</td>
+</tr>
+<tr>
+<td>Dió</td>
+<td>15 g</td>
+<td>98</td>
+<td>2,3 g</td>
+<td>1,0 g</td>
+</tr>
+<tr>
+<td><strong>Összesen</strong></td>
+<td></td>
+<td>504</td>
+<td>17,4 g</td>
+<td>11,4 g</td>
+</tr>
+</tbody>
+</table></div>
+<h3>A modell határai</h3>
+<ul>
+<li>A száraz és a már elkészített élelmiszerekhez külön adatbázissorok tartoznak. Ahol a recept nyers alapanyagot ad meg, a további főzési veszteségeket nem modelleztük. A vízben oldódó vitaminoknál ez különösen lényeges.</li>
+<li>A kenyér a tápanyagokhoz teljes egészében hozzájárul. A teljes gabona grammjainál csak az ismert száraz tömegeket vettük figyelembe.</li>
+<li>A halat fajtával és elkészítéssel azonosítottuk. Az olajos szardínia és a korábbi paradicsomos példakonzerv eltérő termék.</li>
+<li>Az összesített kutatási pontszám helyett a mennyiségeket értékeltük. Az ételadatbázisban nem ellenőrizhető jódot és a bizonytalan transzzsírértékeket kihagytuk az összesítésből.</li>
+</ul></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a> <a href="#ref14" title="EU · 1169/2011 rendelet, I., XIV. és XV. melléklet">14</a></span><b>45</b></footer></section><section id="p44"><div class="top row"><span>Melléklet</span><span>AHEI   /   46</span></div><div class="flow"><h2>Élelmiszeradatok • 1/2</h2><p>Az értékek 100 g ehető részre vonatkoznak. Az NDB számra kattintva az amerikai adatlap nyílik meg.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Alapanyag</th>
+<th>NDB</th>
+<th>kcal</th>
+<th>Feh. g</th>
+<th>Rost g</th>
+<th>Na mg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Zabpehely</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/173904/nutrients">08120</a></td>
+<td>379</td>
+<td>13,2</td>
+<td>10,1</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Barna rizs</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/169703/nutrients">20036</a></td>
+<td>367</td>
+<td>7,5</td>
+<td>3,6</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Bulgur</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/170688/nutrients">20012</a></td>
+<td>342</td>
+<td>12,3</td>
+<td>12,5</td>
+<td>17</td>
+</tr>
+<tr>
+<td>Teljes kiőrlésű tészta</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/169738/nutrients">20124</a></td>
+<td>352</td>
+<td>13,9</td>
+<td>9,2</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Teljes kiőrlésű búzakenyér</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/172688/nutrients">18075</a></td>
+<td>252</td>
+<td>12,4</td>
+<td>6,0</td>
+<td>455</td>
+</tr>
+<tr>
+<td>Zsírszegény natúr joghurt</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/170886/nutrients">01117</a></td>
+<td>63</td>
+<td>5,2</td>
+<td>0,0</td>
+<td>70</td>
+</tr>
+<tr>
+<td>1%-os tej</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/170872/nutrients">01082</a></td>
+<td>42</td>
+<td>3,4</td>
+<td>0,0</td>
+<td>44</td>
+</tr>
+<tr>
+<td>Kemény tojás</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/173424/nutrients">01129</a></td>
+<td>155</td>
+<td>12,6</td>
+<td>0,0</td>
+<td>124</td>
+</tr>
+<tr>
+<td>Cottage cheese (2%)</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/172182/nutrients">01015</a></td>
+<td>81</td>
+<td>10,4</td>
+<td>0,0</td>
+<td>308</td>
+</tr>
+<tr>
+<td>Sült csirkemell</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/171477/nutrients">05064</a></td>
+<td>165</td>
+<td>31,0</td>
+<td>0,0</td>
+<td>74</td>
+</tr>
+<tr>
+<td>Olajos szardínia, szálkával</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/175139/nutrients">15088</a></td>
+<td>208</td>
+<td>24,6</td>
+<td>0,0</td>
+<td>307</td>
+</tr>
+<tr>
+<td>Sült atlanti lazac</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/175168/nutrients">15237</a></td>
+<td>206</td>
+<td>22,1</td>
+<td>0,0</td>
+<td>61</td>
+</tr>
+<tr>
+<td>Lencse</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/172421/nutrients">16070</a></td>
+<td>116</td>
+<td>9,0</td>
+<td>7,9</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Fehérbab</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/175203/nutrients">16050</a></td>
+<td>139</td>
+<td>9,7</td>
+<td>6,3</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Csicseriborsó</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/173757/nutrients">16057</a></td>
+<td>164</td>
+<td>8,9</td>
+<td>7,6</td>
+<td>7</td>
+</tr>
+<tr>
+<td>Főtt burgonya</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/170438/nutrients">11365</a></td>
+<td>87</td>
+<td>1,9</td>
+<td>1,8</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Főtt brokkoli</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/169967/nutrients">11091</a></td>
+<td>35</td>
+<td>2,4</td>
+<td>3,3</td>
+<td>41</td>
+</tr>
+<tr>
+<td>Főtt spenót</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/168463/nutrients">11458</a></td>
+<td>23</td>
+<td>3,0</td>
+<td>2,4</td>
+<td>70</td>
+</tr>
+</tbody>
+</table></div>
+<p>Na = nátrium. A táblázatban a főtt hüvelyesek só nélkül, a csirkemell bőr nélkül, a lazac hozzáadott sütőzsiradék nélkül szerepel. A felhasznált olajat külön számoltuk.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>46</b></footer></section><section id="p45"><div class="top row"><span>Melléklet</span><span>AHEI   /   47</span></div><div class="flow"><h2>Élelmiszeradatok • 2/2</h2><p>Az értékek 100 g ehető részre vonatkoznak. Az NDB számra kattintva az amerikai adatlap nyílik meg.</p>
+<div class="scroller"><table>
+<thead>
+<tr>
+<th>Alapanyag</th>
+<th>NDB</th>
+<th>kcal</th>
+<th>Feh. g</th>
+<th>Rost g</th>
+<th>Na mg</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Paradicsom</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/170457/nutrients">11529</a></td>
+<td>18</td>
+<td>0,9</td>
+<td>1,2</td>
+<td>5</td>
+</tr>
+<tr>
+<td>Uborka</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/168409/nutrients">11205</a></td>
+<td>15</td>
+<td>0,7</td>
+<td>0,5</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Piros paprika</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/170108/nutrients">11821</a></td>
+<td>26</td>
+<td>1,0</td>
+<td>2,1</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Fejes káposzta</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/169975/nutrients">11109</a></td>
+<td>25</td>
+<td>1,3</td>
+<td>2,5</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Sárgarépa</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/170393/nutrients">11124</a></td>
+<td>41</td>
+<td>0,9</td>
+<td>2,8</td>
+<td>69</td>
+</tr>
+<tr>
+<td>Vöröshagyma</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/170000/nutrients">11282</a></td>
+<td>40</td>
+<td>1,1</td>
+<td>1,7</td>
+<td>4</td>
+</tr>
+<tr>
+<td>Fokhagyma</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/169230/nutrients">11215</a></td>
+<td>149</td>
+<td>6,4</td>
+<td>2,1</td>
+<td>17</td>
+</tr>
+<tr>
+<td>Alma</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/171688/nutrients">09003</a></td>
+<td>52</td>
+<td>0,3</td>
+<td>2,4</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Narancs</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/169097/nutrients">09200</a></td>
+<td>47</td>
+<td>0,9</td>
+<td>2,4</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Körte</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/169118/nutrients">09252</a></td>
+<td>57</td>
+<td>0,4</td>
+<td>3,1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Banán</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/173944/nutrients">09040</a></td>
+<td>89</td>
+<td>1,1</td>
+<td>2,6</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Áfonya</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/171711/nutrients">09050</a></td>
+<td>57</td>
+<td>0,7</td>
+<td>2,4</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Dió</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/170187/nutrients">12155</a></td>
+<td>654</td>
+<td>15,2</td>
+<td>6,7</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Mandula</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/170567/nutrients">12061</a></td>
+<td>579</td>
+<td>21,1</td>
+<td>12,5</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Repceolaj</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/172336/nutrients">04582</a></td>
+<td>884</td>
+<td>0,0</td>
+<td>0,0</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Olívaolaj</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/171413/nutrients">04053</a></td>
+<td>884</td>
+<td>0,0</td>
+<td>0,0</td>
+<td>2</td>
+</tr>
+<tr>
+<td>Citromlé</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/167747/nutrients">09152</a></td>
+<td>22</td>
+<td>0,3</td>
+<td>0,3</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Konyhasó</td>
+<td><a href="https://fdc.nal.usda.gov/food-details/173468/nutrients">02047</a></td>
+<td>0</td>
+<td>0,0</td>
+<td>0,0</td>
+<td>38758</td>
+</tr>
+</tbody>
+</table></div>
+<p>A gyümölcsök héját csak akkor számoltuk bele, ha a felsorolt ételben ehető, például az almánál. A só sorában a nátrium értéke 100 grammra szól, a recepthez legfeljebb napi 1 g hozzáadott só tartozik.</p></div><footer><a href="#index">↑ Tartalom</a><span>Források <a href="#ref12" title="USDA FoodData Central · SR Legacy, 2018, CSV-adatok">12</a></span><b>47</b></footer></section><section id="p46"><div class="top row"><span>Források</span><span>AHEI   /   48</span></div><div class="flow"><h2>Kutatások és ajánlások</h2><p>A fejezetekben található rövid kódokhoz itt érhetők el a források. A publikációknál a címre kattintva az eredeti közlemény vagy az összefoglaló nyílik meg.</p>
+<div class="ref" id="refA"><b>A</b> <a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3738221/">Chiuve és mtsai. (2012) · AHEI-2010, 1. táblázat és lábjegyzetei</a></div>
+<div class="ref" id="refM"><b>M</b> <a href="https://pubmed.ncbi.nlm.nih.gov/12450892/">McCullough és mtsai. (2002) · Az eredeti AHEI</a></div>
+<div class="ref" id="refN"><b>N</b> <a href="https://pubmed.ncbi.nlm.nih.gov/25733644/">Harmon és mtsai. (2015) · Multiethnic Cohort</a></div>
+<div class="ref" id="refB"><b>B</b> <a href="https://pubmed.ncbi.nlm.nih.gov/40128348/">Tessier és mtsai. (2025) · Nyolc étrendi mintázat és az egészséges öregedés</a></div>
+<div class="ref" id="refC"><b>C</b> <a href="https://pubmed.ncbi.nlm.nih.gov/28700845/">Sotos-Prieto és mtsai. (2017) · Az étrend változása és a halálozás</a></div>
+<div class="ref" id="refD"><b>D</b> <a href="https://pubmed.ncbi.nlm.nih.gov/33067162/">Morze és mtsai. (2020) · HEI, AHEI és DASH, összesített kohorszvizsgálatok</a></div>
+<div class="ref" id="refE"><b>E</b> <a href="https://www.who.int/news-room/fact-sheets/detail/healthy-diet">WHO · Zsírok, szabad cukrok, só és élelmiszerválasztás</a></div>
+<div class="ref" id="refF"><b>F</b> <a href="https://www.who.int/europe/news-room/04-01-2023-no-level-of-alcohol-consumption-is-safe-for-our-health">WHO Európa · Alkohol és egészségügyi kockázat</a></div>
+<div class="ref" id="refG"><b>G</b> <a href="https://ods.od.nih.gov/factsheets/Omega3FattyAcids-HealthProfessional/">NIH · Omega-3 zsírsavak, 2. táblázat</a></div>
+<div class="ref" id="refH"><b>H</b> <a href="https://www.efsa.europa.eu/en/topics/topic/caffeine">EFSA · Koffein, egyszeri és napi bevitel</a></div>
+<div class="ref" id="refI"><b>I</b> <a href="https://multimedia.efsa.europa.eu/drvs/index.htm">EFSA · Tápanyag-referenciaértékek életkor és nem szerint</a></div>
+<div class="ref" id="refJ"><b>J</b> <a href="https://www.okostanyer.hu/wp-content/uploads/2018/08/mdosz_kreativ_v25.pdf">MDOSZ · OKOSTÁNYÉR felnőtteknek</a></div>
+<div class="ref" id="refK"><b>K</b> <a href="https://www.okostanyer.hu/eteladagok-okosan/">MDOSZ · Ételadagok okosan</a></div>
+<div class="ref" id="refL"><b>L</b> <a href="https://ods.od.nih.gov/factsheets/WYNTK-Consumer/">NIH · Étrend-kiegészítők, szükséglet és kölcsönhatások</a></div>
+<div class="ref" id="refC1"><b>C1</b> <a href="https://doi.org/10.1056/NEJMoa1613502">Sotos-Prieto és mtsai. · A halálozási arányok, NEJM</a></div>
+<div class="ref" id="refI1"><b>I1</b> <a href="https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values">EFSA · A tápanyag-referenciaértékek használata</a></div></div><footer><a href="#index">↑ Tartalom</a><span>Az AHEI a gyakorlatban</span><b>48</b></footer></section><section id="p47"><div class="top row"><span>Források</span><span>AHEI   /   49</span></div><div class="flow"><h2>Nordic Nutrition Recommendations</h2><p>Az északi táplálkozási ajánlások 2023-as kiadásának élelmiszercsoportonkénti fejezetei. Az egészségügyi célértékeket az egészségre vonatkozó részek alapján közöljük.</p>
+<div class="ref" id="ref01"><b>01</b> <a href="https://pub.norden.org/nord2023-003/cereals.html">Gabonafélék</a></div>
+<div class="ref" id="ref02"><b>02</b> <a href="https://pub.norden.org/nord2023-003/nuts-and-seeds.html">Diófélék és magvak</a></div>
+<div class="ref" id="ref03"><b>03</b> <a href="https://pub.norden.org/nord2023-003/fish-and-seafood.html">Halak és tengeri élelmiszerek</a></div>
+<div class="ref" id="ref04"><b>04</b> <a href="https://pub.norden.org/nord2023-003/eggs.html">Tojás</a></div>
+<div class="ref" id="ref05"><b>05</b> <a href="https://pub.norden.org/nord2023-003/milk-and-dairy-products.html">Tej és tejtermékek</a></div>
+<div class="ref" id="ref06"><b>06</b> <a href="https://pub.norden.org/nord2023-003/white-meat.html">Baromfihús</a></div>
+<div class="ref" id="ref07"><b>07</b> <a href="https://pub.norden.org/nord2023-003/potatoes.html">Burgonya</a></div>
+<div class="ref" id="ref08"><b>08</b> <a href="https://pub.norden.org/nord2023-003/beverages.html">Italok</a></div>
+<div class="ref" id="ref09"><b>09</b> <a href="https://pub.norden.org/nord2023-003/fats-and-oils.html">Zsiradékok</a></div>
+<div class="ref" id="ref10"><b>10</b> <a href="https://pub.norden.org/nord2023-003/ultra-processed-foods.html">Ultrafeldolgozott élelmiszerek</a></div>
+<div class="ref" id="ref11"><b>11</b> <a href="https://pub.norden.org/nord2023-003/red-meat.html">NNR 2023 · Vörös hús</a></div></div><footer><a href="#index">↑ Tartalom</a><span>Az AHEI a gyakorlatban</span><b>49</b></footer></section><section id="p48"><div class="top row"><span>Források</span><span>AHEI   /   50</span></div><div class="flow"><h2>Adatok és további útmutatók</h2><p>Az étrend számításához, a címkék értelmezéséhez, a sporthoz és az élelmiszer-biztonsághoz használt kiegészítő források. A 12-es hivatkozás tömörített adatállományt tölt le.</p>
+<div class="ref" id="ref12"><b>12</b> <a href="https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip">USDA FoodData Central · SR Legacy, 2018, CSV-adatok</a></div>
+<div class="ref" id="ref13"><b>13</b> <a href="https://www.efsa.europa.eu/sites/default/files/2017_09_DRVs_summary_report.pdf">EFSA · Tápanyagok, összefoglaló és táblázatok</a></div>
+<div class="ref" id="ref14"><b>14</b> <a href="https://eur-lex.europa.eu/legal-content/HU/TXT/?uri=CELEX:32011R1169">EU · 1169/2011 rendelet, I., XIV. és XV. melléklet</a></div>
+<div class="ref" id="ref15"><b>15</b> <a href="https://www.nhlbi.nih.gov/health/dash-eating-plan">NHLBI · DASH étrend</a></div>
+<div class="ref" id="ref16"><b>16</b> <a href="https://www.heart.org/en/healthy-living/healthy-eating/eat-smart/nutrition-basics/Mediterranean-diet">American Heart Association · Mediterrán étrend</a></div>
+<div class="ref" id="ref17"><b>17</b> <a href="https://pubmed.ncbi.nlm.nih.gov/28642676/">Jäger és mtsai. (2017) · ISSN, sport és fehérje</a></div>
+<div class="ref" id="ref18"><b>18</b> <a href="https://www.who.int/docs/default-source/food-safety/five-keys-to-safer-food-poster/5keys-en.pdf">WHO · Az élelmiszer-biztonság öt alapelve</a></div>
+<div class="ref" id="ref19"><b>19</b> <a href="https://www.food.gov.uk/sites/default/files/media/document/sfbb-chinese-05-cooking-04-rice_0.pdf">Food Standards Agency · A főtt rizs biztonságos hűtése</a></div>
+<div class="ref" id="ref20"><b>20</b> <a href="https://www.foodsafety.gov/blog/how-grill-safely-summer">FoodSafety.gov · Sütési maghőmérsékletek</a></div>
+<div class="ref" id="ref21"><b>21</b> <a href="https://www.niddk.nih.gov/health-information/digestive-diseases/irritable-bowel-syndrome/eating-diet-nutrition">NIDDK · A rostbevitel fokozatos emelése</a></div>
+<div class="ref" id="ref22"><b>22</b> <a href="https://www.efsa.europa.eu/en/press/news/161028">EFSA · D-vitamin és a napfény szerepe</a></div>
+<div class="ref" id="ref23"><b>23</b> <a href="https://www.cuh.nhs.uk/patient-information/milk-allergy/">Cambridge University Hospitals · Tejallergia</a></div>
+<div class="ref" id="ref24"><b>24</b> <a href="https://ods.od.nih.gov/factsheets/Iron-Consumer/">NIH · Vas és felszívódás</a></div>
+<div class="ref" id="ref25"><b>25</b> <a href="https://www.food.gov.uk/print/pdf/node/4286">Food Standards Agency · Maradékok és újramelegítés</a></div>
+<div class="ref" id="ref26"><b>26</b> <a href="https://www.who.int/news-room/fact-sheets/detail/trans-fat">WHO · Transzzsírsavak és az ipari transzzsírok</a></div>
+<div class="ref" id="refJ1"><b>J1</b> <a href="https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/">NIH · Mi befolyásolja a tej és más ételek jódtartalmát?</a></div>
+<div class="ref" id="refJ2"><b>J2</b> <a href="https://www.who.int/news-room/fact-sheets/detail/sodium-reduction">WHO · Sóbevitel és jódozott só</a></div></div><footer><a href="#index">↑ Tartalom</a><span>Az AHEI a gyakorlatban</span><b>50</b></footer></section><section id="p49"><div class="top row"><span>Tájékoztatás</span><span>AHEI   /   51</span></div><div class="flow"><h2>Egészségügyi és jogi nyilatkozat</h2><p><strong>Az AHEI a gyakorlatban ismeretterjesztő kiadvány. Az anyag mesterséges intelligencia közreműködésével készült, és független dietetikus még nem lektorálta.</strong> A forrásellenőrzés és a számítások ismételt lefuttatása nem helyettesíti a szakmai lektorálást.</p>
+<h3>Mire használható?</h3>
+<p>A kézikönyv, a weboldal, az infografikák, a receptek, a táblázatok és a kapcsolódó számítások egészséges felnőttek általános tájékoztatását szolgálják. Használatuk nem hoz létre orvos–beteg vagy dietetikus–kliens kapcsolatot. Az anyag nem ad személyre szabott orvosi vagy dietetikai tanácsot, diagnózist, kezelési tervet vagy gyógyszerelési javaslatot.</p>
+<h3>Mikor kérj egyéni tanácsot?</h3>
+<p>A mintahét adagjai és az AHEI pontozási határai nem határozzák meg a saját szükségletedet. Gyermekek, várandósok, szoptatók, krónikus betegséggel, ételallergiával vagy evészavarral élők, illetve orvosi diétát követők esetén az étrend alkalmazása előtt kérj személyre szabott tanácsot orvostól vagy dietetikustól.</p>
+<p>Ne változtass előírt kezelésen, gyógyszeren vagy étrend-kiegészítő adagján kizárólag az itt olvasottak alapján. Panasz esetén ne halaszd el a szükséges kivizsgálást. Sürgős helyzetben kérj azonnali orvosi segítséget.</p>
+<h3>A számítások korlátai</h3>
+<p>A tápértékek becslések. Az eredményt befolyásolja a termék, az elkészítés, az adag, az adatbázis és az egyéni felszívódás. A számokból nem állapítható meg hiányállapot, teljes tápanyagellátottság vagy egyéni betegségkockázat. Az adagválasztó csak a hozzávalók mennyiségét szorozza meg. Ellenőrizd a termékek aktuális összetételét, az allergéneket, a keresztszennyeződés kockázatát és a biztonságos elkészítés feltételeit.</p>
+<h3>Felelősség és garanciák</h3>
+<p>A szerzők, közreműködők és közzétevők az anyagot jelenlegi állapotában adják közre. A jogszabályok által megengedett legteljesebb mértékben kizárják a tartalom, az adatok és a szoftver pontosságára, teljességére, naprakészségére, hibamentességére, adott célra való alkalmasságára és bármely egészségügyi eredményre vonatkozó garanciákat, valamint a felhasználásból, félreértelmezésből, hibából, hiányosságból, módosításból vagy külső forrás használatából eredő közvetlen és közvetett károkért való felelősséget.</p>
+<p><strong>A kizárás csak az alkalmazandó jog által megengedett körben érvényes.</strong> Nem korlátozza az el nem vonható jogokat, és nem terjed ki különösen a szándékosan okozott, illetve az emberi életet, testi épséget vagy egészséget megkárosító cselekményért fennálló, jogszabály alapján ki nem zárható felelősségre.</p>
+<p>Magyar jogi háttérként lásd a <a href="https://njt.hu/jogszabaly/2013-5-00-00">Polgári Törvénykönyv</a> 6:152. és 6:526. §-át. A nyilatkozat a kiadványhoz és annak felhasználásához kapcsolódik. A felhasználási engedélyeket a <a href="#p50">licencleírás</a> tartalmazza.</p></div><footer><a href="#index">↑ Tartalom</a><span>Az AHEI a gyakorlatban</span><b>51</b></footer></section><section id="p50"><div class="top row"><span>Felhasználás</span><span>AHEI   /   52</span></div><div class="flow"><h2>Engedély és forrásmegjelölés</h2><p><strong>Forrásminta</strong> — <a href="https://github.com/gabre/hungarian-ahei-diet">gabre · Az AHEI a gyakorlatban</a></p>
+<p>A projekt saját tartalmát és saját programkódját az alábbi önálló engedéllyel vagy a vonatkozó szabványos licenccel használhatod. Elég az egyik lehetőség feltételeit teljesíteni.</p>
+<h3>Egyszerű engedély egyetlen feltétellel</h3>
+<p>A jogosult a rendelkezésére álló szerzői és kapcsolódó jogok körében mindenkinek világszerte, díjmentesen, nem kizárólagosan, a jogok védelmi idejére visszavonhatatlanul engedélyezi a saját anyagok és kód egészének vagy részeinek bármilyen célú felhasználását, másolását, terjesztését, nyilvánossághoz közvetítését, fordítását, módosítását, átdolgozását, más műbe építését és ezek kereskedelmi hasznosítását is.</p>
+<p><strong>Az egyetlen feltétel, hogy ha az eredetit vagy az átdolgozását másokkal megosztod, jól azonosíthatóan jelöld meg a forrást.</strong> A fenti forrásminta vagy önmagában a https://github.com/gabre/hungarian-ahei-diet cím elegendő. Ez az engedély a szabványos licencektől független. Nem kell külön licenchivatkozást vagy változásjegyzéket mellékelned, és a saját munkádat más feltételekkel is kiadhatod.</p>
+<h3>Szabványos lehetőségek</h3>
+<ul>
+<li>A saját szövegek, ábrák, receptek, infografikák és dokumentáció a <a href="https://creativecommons.org/licenses/by/4.0/deed.hu">Creative Commons Nevezd meg! 4.0 Nemzetközi</a> licenccel is elérhetők. Ha ezt választod, kövesd a <a href="https://creativecommons.org/licenses/by/4.0/legalcode.en">teljes licencszöveget</a>. Megosztáskor tüntesd fel a forrást, hivatkozz a licencre, jelezd a módosításokat és őrizd meg az előírt közléseket.</li>
+<li>A saját programkód, beleértve a webes adagválasztót és az ellenőrzőprogramot, az <a href="https://opensource.org/license/mit">MIT licenc</a> alapján is használható. E lehetőségnél a szerzői jogi és engedélyezési közlést meg kell őrizni.</li>
+</ul>
+<h3>Hatókör</h3>
+<p>A fenti engedélyek nem adnak jogot külső tanulmányok, adatbázisok, márkajelzések vagy betűkészletek újralicencelésére. A más jogosultak anyagaira saját feltételeik érvényesek. A jogszabály alapján szabadon használható tényekre és adatokra nem keletkezik új korlátozás. A forrásmegjelölés nem jelent szakmai jóváhagyást.</p>
+<p>Az anyag ismeretterjesztő jellegű, független dietetikusi lektorálás még nem történt. <a href="#p49">Egészségügyi tájékoztatás és felelősségi nyilatkozat</a>.</p></div><footer><a href="#index">↑ Tartalom</a><span>Az AHEI a gyakorlatban</span><b>52</b></footer></section></main><script>/* © 2026 gabre — MIT or source credit under https://github.com/gabre/hungarian-ahei-diet/blob/main/LICENSE.md */ const people=document.querySelector('#people');function scale(n){document.querySelectorAll('[data-g]').forEach(x=>x.textContent=Number(x.dataset.g)*n)}people.onchange=()=>scale(people.value);window.onbeforeprint=()=>scale(1);window.onafterprint=()=>scale(people.value);</script></body></html>
