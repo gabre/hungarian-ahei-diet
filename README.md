@@ -12,7 +12,7 @@ A kiadvány független orvosi, dietetikusi vagy tudományos szakmai lektorálás
 
 Célja kizárólag az ismeretterjesztés, az önálló tájékozódás és a további szakmai párbeszéd elősegítése. Az olvasót arra ösztönözzük, hogy az állításokat az eredeti források alapján is ellenőrizze.
 
-A kézikönyv egészséges felnőtteknek szól. A receptek és a számítások példák. Egészségügyi döntésekhez kérj személyre szabott tanácsot. [Teljes egészségügyi és felelősségi nyilatkozat](FELELOSSEG.md)
+A kézikönyv egészséges felnőtteknek szól. A mennyiségek értelmezését konyhai példák segítik. Egészségügyi döntésekhez kérj személyre szabott tanácsot. [Teljes egészségügyi és felelősségi nyilatkozat](FELELOSSEG.md)
 
 ## Szabad felhasználás
 
@@ -22,23 +22,22 @@ A projekt saját anyagait és kódját másolhatod, átdolgozhatod és üzleti c
 
 Aki szabványos licencet szeretne, a saját tartalomhoz a [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/deed.hu), a kódhoz az [MIT](LICENSE-CODE.txt) feltételeit választhatja. A külső forrásokra és betűtípusokra saját feltételeik érvényesek.
 
-## Harmadik kiadás
+## Negyedik kiadás
 
-A 2026. december 28-i forrásellenőrzés a második kiadásra vonatkozik. A javítások már szerepelnek a harmadik kiadásban. A 38–40. oldal tartalmazza a tápanyageredményeket, a fitát- és D-vitamin-számítást és a zöldségadagok levezetését. A receptek és a bevásárlólista változatlanok.
+A kézikönyv az étrendi mintázatoktól az AHEI-2010 pontozásán át a hétköznapi döntésekig vezet. A nyitófejezet Tessier és munkatársai kutatásából indul ki. A hPDI az egészséges növényi alapú táplálkozás mutatója. A vegetáriánus vagy vegán étrend követése önmagában nem határozza meg a pontszámot.
 
-- [Kritikai jelentés](audit/AHEI_forrasellenorzes.md)
-- [Webes kézikönyv](kiadas/AHEI_kezikonyv.html) · letöltés után böngészőben nyitható meg
-- [Nyomtatható kézikönyv](kiadas/AHEI_kezikonyv.pdf)
-- [Kétoldalas infografika](kiadas/AHEI_infografikak.pdf)
-- [Miért?](kiadas/AHEI_miert.png) · [Mit és hogyan?](kiadas/AHEI_mit_es_hogyan.png)
+- **Az AHEI a gyakorlatban** · [Kézikönyv PDF-ben](kiadas/AHEI_kezikonyv.pdf) · [HTML](kiadas/AHEI_kezikonyv.html)
+- **Az egészséges étrendek közös alapelvei** · [Önálló háttéranyag PDF-ben](kiadas/AHEI_kozos_alapelvek.pdf) · [HTML](kiadas/AHEI_kozos_alapelvek.html)
+- [Infografikák PDF-ben](kiadas/AHEI_infografikak.pdf) · [Miért?](kiadas/AHEI_miert.png) · [Mit és hogyan?](kiadas/AHEI_mit_es_hogyan.png)
 
-## A számok ellenőrzése
+A HTML-fájlokat letöltés után böngészőben olvashatod. A nyomtatott kézikönyv 3–7. oldalán találod az új fejezetet, a 35. oldalon pedig a hozzá tartozó forrásjegyzéket. A heti önellenőrző lap saját szokásaid áttekintésére szolgál. Konkrét étrend összeállítása külön munka lesz.
 
-Python 3.10 vagy újabb és a beautifulsoup4 csomag szükséges. Töltsd le a [USDA SR Legacy 2018 CSV-adatokat](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip). Az ellenőrzéshez a kicsomagolt sr_legacy_food.csv és food_nutrient.csv közös könyvtárát kell megadni.
+## Korábbi kiadások
+
+Az [ellenőrzési jelentés](audit/AHEI_forrasellenorzes.md) a második kiadásról szól. A [harmadik kiadás](https://github.com/gabre/hungarian-ahei-diet/tree/84c59d9c0717c2930812057a03d02ca12b1793b1) tartalmazza a korábbi mintahét számításait. Az audit/check.py és az audit/eredmenyek.txt ehhez a korábbi menühöz tartozik. Az új kézikönyv önállóan használható.
+
+A korábbi számítások megismétléséhez az ellenőrzőprogram második paramétere a harmadik kiadás HTML-fájljának helye. Python 3.10 vagy újabb, az lxml csomag és a kicsomagolt [USDA SR Legacy adatok](https://fdc.nal.usda.gov/fdc-datasets/FoodData_Central_sr_legacy_food_csv_2018-04.zip) szükségesek.
 
 ```sh
-python3 -m pip install beautifulsoup4
-python3 audit/check.py /path/to/csv
+python3 audit/check.py /path/to/csv /path/to/third-edition/AHEI_kezikonyv.html
 ```
-
-A program a kézikönyv HTML-tábláira épít. Ellenőrzi a receptek energiaértékét, a napi tápanyagokat, a bevásárlólistát és a mikrotápanyag-átlagokat. A mintaétrend feltételezéseit a jelentés részletezi. Az ellenőrzés futásának eredménye az [audit könyvtárban](audit/eredmenyek.txt) található.

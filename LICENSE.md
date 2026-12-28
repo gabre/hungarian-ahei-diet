@@ -13,7 +13,7 @@ A jogosult a rendelkezésére álló szerzői és kapcsolódó jogok körében m
 ## Szabványos lehetőségek
 
 - A saját szövegek, ábrák, receptek, infografikák és dokumentáció a [Creative Commons Nevezd meg! 4.0 Nemzetközi](https://creativecommons.org/licenses/by/4.0/deed.hu) licenccel is elérhetők. Ha ezt választod, kövesd a [teljes licencszöveget](https://creativecommons.org/licenses/by/4.0/legalcode.en). Megosztáskor tüntesd fel a forrást, hivatkozz a licencre, jelezd a módosításokat és őrizd meg az előírt közléseket.
-- A saját programkód, beleértve a webes adagválasztót és az ellenőrzőprogramot, az [MIT licenc](LICENSE-CODE.txt) alapján is használható. E lehetőségnél a szerzői jogi és engedélyezési közlést meg kell őrizni.
+- A saját programkód, beleértve a korábbi kiadások adagválasztóját és ellenőrzőprogramját, az [MIT licenc](LICENSE-CODE.txt) alapján is használható. E lehetőségnél a szerzői jogi és engedélyezési közlést meg kell őrizni.
 
 ## Hatókör
 

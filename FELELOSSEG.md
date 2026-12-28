@@ -16,17 +16,17 @@ A forrásellenőrzés és a számítások ismételt lefuttatása nem helyettesí
 
 ## Mire használható?
 
-A kézikönyv, a weboldal, az infografikák, a receptek, a táblázatok és a kapcsolódó számítások egészséges felnőttek általános tájékoztatását szolgálják. Használatuk nem hoz létre orvos–beteg vagy dietetikus–kliens kapcsolatot. Az anyag nem ad személyre szabott orvosi vagy dietetikai tanácsot, diagnózist, kezelési tervet vagy gyógyszerelési javaslatot.
+A kézikönyv, a weboldal, az infografikák, a táblázatok és a kapcsolódó számítások egészséges felnőttek általános tájékoztatását szolgálják. Használatuk nem hoz létre orvos–beteg vagy dietetikus–kliens kapcsolatot. Az anyag nem ad személyre szabott orvosi vagy dietetikai tanácsot, diagnózist, kezelési tervet vagy gyógyszerelési javaslatot.
 
 ## Mikor kérj egyéni tanácsot?
 
-A mintahét adagjai és az AHEI pontozási határai nem határozzák meg a saját szükségletedet. Gyermekek, várandósok, szoptatók, krónikus betegséggel, ételallergiával vagy evészavarral élők, illetve orvosi diétát követők esetén az étrend alkalmazása előtt kérj személyre szabott tanácsot orvostól vagy dietetikustól.
+A konyhai példák mennyiségei és az AHEI pontozási határai nem határozzák meg a saját szükségletedet. Gyermekek, várandósok, szoptatók, krónikus betegséggel, ételallergiával vagy evészavarral élők, illetve orvosi diétát követők esetén az étrend alkalmazása előtt kérj személyre szabott tanácsot orvostól vagy dietetikustól.
 
 Ne változtass előírt kezelésen, gyógyszeren vagy étrend-kiegészítő adagján kizárólag az itt olvasottak alapján. Panasz esetén ne halaszd el a szükséges kivizsgálást. Sürgős helyzetben kérj azonnali orvosi segítséget.
 
 ## A számítások korlátai
 
-A tápértékek becslések. Az eredményt befolyásolja a termék, az elkészítés, az adag, az adatbázis és az egyéni felszívódás. A számokból nem állapítható meg hiányállapot, teljes tápanyagellátottság vagy egyéni betegségkockázat. Az adagválasztó csak a hozzávalók mennyiségét szorozza meg. Ellenőrizd a termékek aktuális összetételét, az allergéneket, a keresztszennyeződés kockázatát és a biztonságos elkészítés feltételeit.
+A tápértékek becslések. Az eredményt befolyásolja a termék, az elkészítés, az adag, az adatbázis és az egyéni felszívódás. A számokból nem állapítható meg hiányállapot, teljes tápanyagellátottság vagy egyéni betegségkockázat. Ellenőrizd a termékek aktuális összetételét, az allergéneket, a keresztszennyeződés kockázatát és a biztonságos elkészítés feltételeit.
 
 ## Felelősség és garanciák
 
