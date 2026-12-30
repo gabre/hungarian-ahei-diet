@@ -36,7 +36,7 @@ A HTML-fájlokat letöltés után böngészőben olvashatod. A nyomtatott kézik
 
 [Nyomtatható füzet](kiadas/Pannon_Etrend.pdf) · [Böngészőben olvasható változat](kiadas/Pannon_Etrend.html)
 
-A 36 oldalas második kiadásban 43 recept szerepel. A bevásárlólista a két felnőttre tervezett nyár végi mintahétre vonatkozik. A 17. oldalon kattintható receptmutató, a 19–36. oldalon további 36 választható fogás található. A menü az AHEI elveit alkalmazza. A teljes pontszámot és a napi tápanyagbevitelt nem számítottuk ki. A receptek nem estek át konyhai próbán vagy független dietetikusi lektoráláson.
+A 78 oldalas harmadik kiadásban 105 főétel, 8 leves és 10 desszert szerepel. A 17–19. oldalon kattintható receptmutató található. A HTML-változatban ételnévre és hozzávalóra is kereshetsz. A bevásárlólista a két felnőttre tervezett nyár végi mintahétre vonatkozik. A menü az AHEI elveit alkalmazza. A teljes pontszámot és a napi tápanyagbevitelt nem számítottuk ki. A receptek nem estek át konyhai próbán vagy független dietetikusi lektoráláson.
 
 ## Korábbi kiadások
 
