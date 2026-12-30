@@ -36,7 +36,7 @@ A HTML-fájlokat letöltés után böngészőben olvashatod. A nyomtatott kézik
 
 [Nyomtatható füzet](kiadas/Pannon_Etrend.pdf) · [Böngészőben olvasható változat](kiadas/Pannon_Etrend.html)
 
-A 78 oldalas harmadik kiadásban 105 főétel, 8 leves és 10 desszert szerepel. A 17–19. oldalon kattintható receptmutató található. A HTML-változatban ételnévre és hozzávalóra is kereshetsz. A bevásárlólista a két felnőttre tervezett nyár végi mintahétre vonatkozik. A menü az AHEI elveit alkalmazza. A teljes pontszámot és a napi tápanyagbevitelt nem számítottuk ki. A receptek nem estek át konyhai próbán vagy független dietetikusi lektoráláson.
+A negyedik kiadás 93 oldalon 149 receptet tartalmaz. A 17–19. oldalon az eredeti 123 recept mutatóját, a 79. oldalon 20 gyors reggelit és vacsorát, a 90. oldalon a pizzatészta és a szósz alapreceptjét és hat pizza mutatóját találod. Húsz receptnél külön változat segíti a hús vagy a felvágott helyettesítését. A HTML-változatban a hozzávalók és az alternatívák között is kereshetsz. A bevásárlólista a két felnőttre tervezett nyár végi mintahétre vonatkozik. A menü az AHEI elveit alkalmazza. A teljes pontszámot és a napi tápanyagbevitelt nem számítottuk ki. A receptek nem estek át konyhai próbán vagy független dietetikusi lektoráláson.
 
 ## Korábbi kiadások
 
