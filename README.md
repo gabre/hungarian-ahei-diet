@@ -32,6 +32,12 @@ A kézikönyv az étrendi mintázatoktól az AHEI-2010 pontozásán át a hétk�
 
 A HTML-fájlokat letöltés után böngészőben olvashatod. A nyomtatott kézikönyv 3–7. oldalán találod az egészséges étrendek közös elveit. A 9. oldal az étrendváltás kutatási eredményeit magyarázza el. A 10. oldalon az adagok és a mértékegységek, a 11. oldalon a pontozási szabályok találhatók. A 33. oldal a forrásjegyzék, a 34. oldal az egészségügyi és jogi összefoglaló. A heti önellenőrző lap saját szokásaid áttekintésére szolgál. A magyar konyhát és a mintamenüt külön füzetben dolgoztuk fel.
 
+## Európai főételek – 28 recept az AHEI elvei szerint
+
+[Nyomtatható könyv](kiadas/Europai_foetelek.pdf) · [Kereshető változat](kiadas/Europai_foetelek.html)
+
+Négy történelmi ihletésű főétel az Eats History nyomán és 24 regionális fogás. Mind a hét marha- vagy sertéshúsos recepthez pulykás változat is tartozik.
+
 ## Pannon Étrend – A magyar konyha az egészséges táplálkozás alapelvei szerint
 
 [Nyomtatható füzet](kiadas/Pannon_Etrend.pdf) · [Böngészőben olvasható változat](kiadas/Pannon_Etrend.html)
